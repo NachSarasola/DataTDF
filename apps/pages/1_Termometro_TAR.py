@@ -231,7 +231,7 @@ with col_left:
         },
         gauge={
             'axis': {'range': [-3.0, 3.0], 'tickwidth': 1, 'tickcolor': "#7f8c8d", 'tickvals': [-3, -1.5, -0.5, 0.5, 1.5, 3]},
-            'bar': {'color': "#2c5f8a", 'width': 5},
+            'bar': {'color': "#2c5f8a", 'thickness': 0.75},
             'bgcolor': "white",
             'borderwidth': 1,
             'bordercolor': "#d5dbdb",
