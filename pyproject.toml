@@ -46,6 +46,7 @@ dashboard = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+norecursedirs = ["archive", "tests/archive"]
 
 [tool.ruff]
 target-version = "py311"

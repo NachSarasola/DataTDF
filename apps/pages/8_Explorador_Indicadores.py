@@ -1,6 +1,16 @@
 """Page 8: Explorador de Indicadores del Panel PEP."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Add project root and src/ to sys.path to enable absolute imports on Streamlit Cloud
+ROOT_DIR = Path(__file__).resolve().parents[2]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+if str(ROOT_DIR / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "src"))
+
 import pandas as pd
 import numpy as np
 import streamlit as st
@@ -33,11 +43,75 @@ if indicators is None or indicators.empty or transforms is None or transforms.em
 # Spanish labels mapping
 uid_to_name = get_uid_to_name_mapping(transforms)
 
+# ─── Sidebar Controls (Perfectionist Improvements) ──────────────────────────
+st.sidebar.markdown("### 🛠️ Ajustes de Alta Precisión")
+
+ref_era = st.sidebar.selectbox(
+    "Período de Referencia",
+    ["Era Moderna (2015-2026) [Recomendado]", "Histórico Completo (2004-2026)"],
+    index=0,
+    help="Filtra los datos históricos en la serie y el gráfico de dispersión interactivo para visualizar el comportamiento moderno."
+)
+
+opt_permits = st.sidebar.toggle(
+    "Alinear Rezago de Permisos (t-2)",
+    value=True,
+    help="Desplaza los permisos de edificación 2 meses hacia atrás para sincronizar el trámite administrativo con el inicio de obra física real en la serie y gráficos."
+)
+
+opt_energy = st.sidebar.toggle(
+    "Filtrar Ruido Térmico en Energía",
+    value=True,
+    help="Aplica un ajuste estacional mensual a la demanda de electricidad para eliminar el efecto de calefacción por temperaturas extremas en la serie y gráficos."
+)
+
+# Apply optimizations to a working copy
+indicators_work = indicators.copy()
+
+if opt_permits and "construccion_permisos" in indicators_work.columns:
+    indicators_work["construccion_permisos"] = indicators_work["construccion_permisos"].shift(2)
+
+if opt_energy:
+    for col in ["elec_grandes_demandas", "elec_medianas_demandas"]:
+        if col in indicators_work.columns:
+            monthly_means = indicators_work.groupby(indicators_work.index.month)[col].transform('mean')
+            indicators_work[col] = indicators_work[col] - monthly_means
+
+if "Era Moderna" in ref_era:
+    indicators_work = indicators_work[indicators_work.index >= "2015-01-01"]
+
+# Calculate freshness lags to classify/filter
+max_overall_date = indicators.index.max()
+var_lags = {}
+for col in indicators.columns:
+    s = indicators[col].dropna()
+    if not s.empty:
+        date_max = s.index.max()
+        delta_months = (max_overall_date.year - date_max.year) * 12 + (max_overall_date.month - date_max.month)
+        var_lags[col] = delta_months
+    else:
+        var_lags[col] = 999
+
 # Dropdown Selector
 st.markdown("##### Seleccionar Variable del Panel")
+
+show_inactive = st.toggle(
+    "Mostrar variables inactivas / históricas (Grupo C)",
+    value=False,
+    help="Por defecto, se ocultan las variables discontinuadas o con rezago mayor a 12 meses para simplificar la exploración."
+)
+
+all_options = sorted([c for c in indicators_work.columns if c in uid_to_name or c in transforms["label"].values])
+if not show_inactive:
+    options = [c for c in all_options if var_lags.get(c, 999) <= 12]
+    if not options:  # fallback
+        options = all_options
+else:
+    options = all_options
+
 sel_col = st.selectbox(
     "Variable",
-    options=sorted([c for c in indicators.columns if c in uid_to_name or c in transforms["label"].values]),
+    options=options,
     format_func=lambda x: format_uid(x, uid_to_name)
 )
 
@@ -54,7 +128,7 @@ st.markdown(f"**Bloque Sectorial:** `{block_name}` · **Código de Transformaci�
 
 # ─── Filtering and Prep ──────────────────────────────────────────────────────
 
-s_data = indicators[sel_col].dropna()
+s_data = indicators_work[sel_col].dropna()
 
 if s_data.empty:
     st.warning("La serie seleccionada está vacía.")

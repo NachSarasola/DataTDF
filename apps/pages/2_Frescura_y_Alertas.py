@@ -1,6 +1,16 @@
 """Page 2: Frescura del Panel y Alertas de Coyuntura."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Add project root and src/ to sys.path to enable absolute imports on Streamlit Cloud
+ROOT_DIR = Path(__file__).resolve().parents[2]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+if str(ROOT_DIR / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "src"))
+
 import pandas as pd
 import numpy as np
 import streamlit as st
@@ -30,6 +40,48 @@ if indicators is None or indicators.empty or transforms is None or transforms.em
 
 # Spanish labels mapping
 uid_to_name = get_uid_to_name_mapping(transforms)
+
+# ─── Sidebar Controls (Perfectionist Improvements) ──────────────────────────
+st.sidebar.markdown("### 🛠️ Ajustes de Alta Precisión")
+
+ref_era = st.sidebar.selectbox(
+    "Período de Referencia",
+    ["Era Moderna (2015-2026) [Recomendado]", "Histórico Completo (2004-2026)"],
+    index=0,
+    help="Define el rango histórico para calcular la media y desvío estándar de los indicadores para la detección de sorpresas estadísticas."
+)
+
+opt_permits = st.sidebar.toggle(
+    "Alinear Rezago de Permisos (t-2)",
+    value=True,
+    help="Desplaza los permisos de edificación 2 meses hacia atrás para sincronizar el trámite administrativo con el inicio de obra física real en la frescura y sorpresas."
+)
+
+opt_energy = st.sidebar.toggle(
+    "Filtrar Ruido Térmico en Energía",
+    value=True,
+    help="Aplica un ajuste estacional mensual a la demanda de electricidad para eliminar los picos extremos de calefacción invernal en la frescura y sorpresas."
+)
+
+# Apply optimizations to a working copy
+indicators_work = indicators.copy()
+
+if opt_permits and "construccion_permisos" in indicators_work.columns:
+    indicators_work["construccion_permisos"] = indicators_work["construccion_permisos"].shift(2)
+
+if opt_energy:
+    for col in ["elec_grandes_demandas", "elec_medianas_demandas"]:
+        if col in indicators_work.columns:
+            monthly_means = indicators_work.groupby(indicators_work.index.month)[col].transform('mean')
+            indicators_work[col] = indicators_work[col] - monthly_means
+
+if "Era Moderna" in ref_era:
+    # We restrict history for Z-score calculation to post-2015
+    # Note: Keep the full history in indicators_work for shifted values, but we can filter it here
+    indicators_work = indicators_work[indicators_work.index >= "2015-01-01"]
+
+# Re-assign to indicators so all downstream freshness checks and surprise alerts use the optimized data
+indicators = indicators_work
 
 # ─── Data Freshness (Semáforo) ───────────────────────────────────────────────
 

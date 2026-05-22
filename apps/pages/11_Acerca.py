@@ -1,6 +1,16 @@
 """Page 11: About — Methodology explanation and references."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Add project root and src/ to sys.path to enable absolute imports on Streamlit Cloud
+ROOT_DIR = Path(__file__).resolve().parents[2]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+if str(ROOT_DIR / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "src"))
+
 import streamlit as st
 
 from tdf_pipeline.reporting.design_system import render_glossary_html, GLOSSARY

@@ -1,6 +1,16 @@
 """Page 6: Matriz de Correlaciones y Descubrimientos Cíclicos."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Add project root and src/ to sys.path to enable absolute imports on Streamlit Cloud
+ROOT_DIR = Path(__file__).resolve().parents[2]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+if str(ROOT_DIR / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "src"))
+
 import pandas as pd
 import numpy as np
 import streamlit as st
@@ -79,6 +89,28 @@ st.markdown("""
     </div>
 </div>
 """, unsafe_allow_html=True)
+
+# ─── Sidebar Controls (Perfectionist Improvements) ──────────────────────────
+st.sidebar.markdown("### 🛠️ Ajustes de Alta Precisión")
+
+ref_era = st.sidebar.selectbox(
+    "Período de Referencia",
+    ["Era Moderna (2015-2026) [Recomendado]", "Histórico Completo (2004-2026)"],
+    index=0,
+    help="Filtra los datos históricos en el gráfico de dispersión interactivo para visualizar correlaciones modernas."
+)
+
+opt_permits = st.sidebar.toggle(
+    "Alinear Rezago de Permisos (t-2)",
+    value=True,
+    help="Desplaza los permisos de edificación 2 meses hacia atrás para sincronizar el trámite administrativo con el inicio de obra física real en el gráfico."
+)
+
+opt_energy = st.sidebar.toggle(
+    "Filtrar Ruido Térmico en Energía",
+    value=True,
+    help="Aplica un ajuste estacional mensual a la demanda de electricidad en el gráfico para eliminar el efecto de calefacción por temperaturas extremas."
+)
 
 # ─── Controls (Side-by-Side Filters) ─────────────────────────────────────────
 
@@ -223,13 +255,37 @@ if not filtered_df.empty:
         indicators_raw = load_indicators()
         
         if indicators_raw is not None and sel_pred in indicators_raw.columns and sel_tgt in indicators_raw.columns:
-            # Shift predictor series to align with target at lag_opt
-            p_series = indicators_raw[sel_pred].shift(lag_opt)
-            t_series = indicators_raw[sel_tgt]
+            # Shift and clean working copies of variables
+            ind_copy = indicators_raw.copy()
+            
+            # 1. Apply Building Permits Optimization (t-2)
+            if opt_permits and "construccion_permisos" in ind_copy.columns:
+                ind_copy["construccion_permisos"] = ind_copy["construccion_permisos"].shift(2)
+                
+            # 2. Apply Energy Seasonal Adjustment (remove heating spikes)
+            if opt_energy:
+                for col in ["elec_grandes_demandas", "elec_medianas_demandas"]:
+                    if col in ind_copy.columns:
+                        monthly_means = ind_copy.groupby(ind_copy.index.month)[col].transform('mean')
+                        ind_copy[col] = ind_copy[col] - monthly_means
+                        
+            # 3. Apply reference period filtering
+            if "Era Moderna" in ref_era:
+                ind_copy = ind_copy[ind_copy.index >= "2015-01-01"]
+            
+            p_series = ind_copy[sel_pred].shift(lag_opt)
+            t_series = ind_copy[sel_tgt]
             
             scatter_df = pd.DataFrame({"Predictor": p_series, "Target": t_series}).dropna()
             
             if not scatter_df.empty:
+                # Compute dynamic correlation
+                from scipy import stats as scipy_stats
+                try:
+                    r_dynamic, p_dynamic = scipy_stats.pearsonr(scatter_df["Predictor"], scatter_df["Target"])
+                except Exception:
+                    r_dynamic, p_dynamic = r_val, 0.0
+                    
                 fig_scat = go.Figure()
                 fig_scat.add_trace(go.Scatter(
                     x=scatter_df["Predictor"],
@@ -266,8 +322,15 @@ if not filtered_df.empty:
                 )
                 
                 st.plotly_chart(fig_scat, use_container_width=True)
-                st.caption(f"Correlación lineal: r = {r_val:+.3f} con un rezago predictivo de {lag_opt} meses (N = {len(scatter_df)} meses).")
+                
+                # Custom descriptive warning or alert on statistical significance
+                sig_text = "Estadísticamente significativa (p < 0.05)" if p_dynamic < 0.05 else "No significativa estadísticamente (p >= 0.05)"
+                st.caption(
+                    f"**Correlación en tiempo real:** $r = {r_dynamic:+.3f}$ (p-value: ${p_dynamic:.4f}$, N = {len(scatter_df)} meses) — **{sig_text}**."
+                )
             else:
                 st.info("No hay observaciones concurrentes suficientes para graficar la dispersión.")
+        else:
+            st.info("No hay observaciones concurrentes suficientes para graficar la dispersión.")
 else:
     st.caption("Filtre la tabla de arriba para habilitar el gráfico de dispersión.")

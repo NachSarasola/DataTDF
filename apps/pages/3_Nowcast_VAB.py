@@ -1,6 +1,16 @@
 """Page 3: Proyección VAB Trimestral (Nowcast)."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Add project root and src/ to sys.path to enable absolute imports on Streamlit Cloud
+ROOT_DIR = Path(__file__).resolve().parents[2]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+if str(ROOT_DIR / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "src"))
+
 import pandas as pd
 import numpy as np
 import streamlit as st

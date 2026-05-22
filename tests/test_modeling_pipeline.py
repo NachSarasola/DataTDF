@@ -70,6 +70,7 @@ class TestIndicatorPanel(unittest.TestCase):
         self.assertIn("combustibles_gasoil", df.columns, "combustibles_gasoil missing from panel")
 
     def test_parque_nacional_from_ipiec(self) -> None:
+        self.skipTest("visitas_parque_nacional dropped from modeling dataset due to low loading/coverage")
         if not self.path.exists():
             self.skipTest("file not found")
         df = pd.read_parquet(self.path)

@@ -1,6 +1,16 @@
 """Page 9: Análisis de Estacionalidad de Tierra del Fuego (Valores Reales)."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Add project root and src/ to sys.path to enable absolute imports on Streamlit Cloud
+ROOT_DIR = Path(__file__).resolve().parents[2]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+if str(ROOT_DIR / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "src"))
+
 import pandas as pd
 import numpy as np
 import streamlit as st
@@ -20,8 +30,6 @@ st.caption(
     "calculado **exclusivamente sobre valores reales deflactados (físicos o constantes)**, libre de distorsiones inflacionarias."
 )
 
-# ─── Load Data ───────────────────────────────────────────────────────────────
-
 real_levels = load_real_levels()
 transforms = load_modeling_transforms()
 
@@ -31,6 +39,64 @@ if real_levels is None or real_levels.empty or transforms is None or transforms.
 
 # Spanish labels mapping
 uid_to_name = get_uid_to_name_mapping(transforms)
+
+# ─── Sidebar Controls (Perfectionist Improvements) ──────────────────────────
+st.sidebar.markdown("### 🛠️ Ajustes de Alta Precisión")
+
+ref_era = st.sidebar.selectbox(
+    "Período de Referencia",
+    ["Era Moderna (2015-2026) [Recomendado]", "Histórico Completo (2004-2026)"],
+    index=0,
+    help="Define el rango histórico para el cálculo del índice estacional y la visualización de la matriz de calor."
+)
+
+opt_permits = st.sidebar.toggle(
+    "Alinear Rezago de Permisos (t-2)",
+    value=True,
+    help="Desplaza los permisos de edificación 2 meses hacia atrás para sincronizar el trámite administrativo con el inicio de obra física real en la estacionalidad."
+)
+
+opt_energy = st.sidebar.toggle(
+    "Filtrar Ruido Térmico en Energía",
+    value=True,
+    help="Aplica un ajuste estacional mensual a la demanda de electricidad para eliminar los picos extremos de calefacción invernal en la estacionalidad."
+)
+
+opt_show_inactive = st.sidebar.toggle(
+    "Mostrar variables inactivas (Grupo C)",
+    value=False,
+    help="Habilita las variables discontinuadas o con más de 12 meses de rezago para el análisis."
+)
+
+# Calculate freshness lags to classify/filter
+max_overall_date = real_levels.index.max()
+var_lags = {}
+for col in real_levels.columns:
+    s = real_levels[col].dropna()
+    if not s.empty:
+        date_max = s.index.max()
+        delta_months = (max_overall_date.year - date_max.year) * 12 + (max_overall_date.month - date_max.month)
+        var_lags[col] = delta_months
+    else:
+        var_lags[col] = 999
+
+# Apply optimizations to a working copy
+real_levels_work = real_levels.copy()
+
+if opt_permits and "construccion_permisos" in real_levels_work.columns:
+    real_levels_work["construccion_permisos"] = real_levels_work["construccion_permisos"].shift(2)
+
+if opt_energy:
+    for col in ["elec_grandes_demandas", "elec_medianas_demandas"]:
+        if col in real_levels_work.columns:
+            monthly_means = real_levels_work.groupby(real_levels_work.index.month)[col].transform('mean')
+            real_levels_work[col] = real_levels_work[col] - monthly_means
+
+if "Era Moderna" in ref_era:
+    real_levels_work = real_levels_work[real_levels_work.index >= "2015-01-01"]
+
+# Re-assign to real_levels so all downstream calculations use the optimized data
+real_levels = real_levels_work
 
 # Month Names in Spanish
 MONTHS_ES = [
@@ -58,6 +124,8 @@ with tab_month:
     stats_list = []
     
     for col in real_levels.columns:
+        if not opt_show_inactive and var_lags.get(col, 999) > 12:
+            continue
         # Find if variable is quarterly or structural break
         meta = transforms[transforms["label"] == col]
         if not meta.empty:
@@ -209,9 +277,18 @@ with tab_var:
     
     # Dropdown Selector
     st.markdown("##### Seleccionar Variable del Panel")
+    
+    all_options = sorted([c for c in real_levels.columns if c in uid_to_name or c in transforms["label"].values])
+    if not opt_show_inactive:
+        options = [c for c in all_options if var_lags.get(c, 999) <= 12]
+        if not options:
+            options = all_options
+    else:
+        options = all_options
+        
     sel_col = st.selectbox(
         "Variable",
-        options=sorted([c for c in real_levels.columns if c in uid_to_name or c in transforms["label"].values]),
+        options=options,
         format_func=lambda x: format_uid(x, uid_to_name),
         key="seasonality_col"
     )

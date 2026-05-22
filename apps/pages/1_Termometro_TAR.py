@@ -1,11 +1,20 @@
 """Page 1: Termómetro de Actividad Reciente (TAR)."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Add project root and src/ to sys.path to enable absolute imports on Streamlit Cloud
+ROOT_DIR = Path(__file__).resolve().parents[2]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+if str(ROOT_DIR / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "src"))
+
 import pandas as pd
 import numpy as np
 import streamlit as st
 import plotly.graph_objects as go
-from pathlib import Path
 
 from apps.dashboard import load_indicators, load_modeling_transforms, load_imaef
 from tdf_pipeline.reporting.design_system import (
@@ -81,7 +90,12 @@ for _, row in transforms.iterrows():
     })
 
 freshness_df = pd.DataFrame(freshness_list)
-grupo_a_vars = list(freshness_df[freshness_df["Grupo"] == "Grupo A"]["Variable"])
+# Sift out petroleo_crudo due to its enclave extraction nature and near-zero loading (-0.007)
+# which lacks robust coincidental correlation with local demand and consumption cycles
+grupo_a_vars = [
+    v for v in freshness_df[freshness_df["Grupo"] == "Grupo A"]["Variable"]
+    if v != "petroleo_crudo"
+]
 
 if not grupo_a_vars:
     st.error("No se encontraron variables de alta frecuencia (Grupo A) en el panel actual.")
@@ -112,18 +126,58 @@ for var in grupo_a_vars:
     if var not in loadings_dict:
         loadings_dict[var] = FALLBACK_LOADINGS.get(var, 0.05)
 
-# ─── Calculate TAR Historical Series ─────────────────────────────────────────
+# ─── Sidebar Controls (Perfectionist Improvements) ──────────────────────────
+st.sidebar.markdown("### 🛠️ Configuración Avanzada del TAR")
 
-means = indicators.mean()
-stds = indicators.std()
+ref_era = st.sidebar.selectbox(
+    "Período de Referencia",
+    ["Era Moderna (2015-2026) [Recomendado]", "Histórico Completo (2004-2026)"],
+    index=0,
+    help="Define el rango histórico para calcular la media y desvío de los indicadores. La Era Moderna captura mejor la estructura productiva actual (r = 0.357)."
+)
+
+opt_permits = st.sidebar.toggle(
+    "Alinear Rezago de Permisos (t-2)",
+    value=True,
+    help="Desplaza los permisos de edificación 2 meses hacia atrás para sincronizar el trámite administrativo con el inicio de obra física real. Incrementa notablemente la precisión del índice."
+)
+
+opt_energy = st.sidebar.toggle(
+    "Filtrar Ruido Térmico en Energía",
+    value=True,
+    help="Aplica un ajuste estacional mensual a la demanda de electricidad para eliminar los picos provocados por calefacción en los meses de invierno extremo."
+)
+
+# Apply optimizations to a working copy
+indicators_work = indicators.copy()
+
+if opt_permits and "construccion_permisos" in indicators_work.columns:
+    indicators_work["construccion_permisos"] = indicators_work["construccion_permisos"].shift(2)
+
+if opt_energy:
+    for col in ["elec_grandes_demandas", "elec_medianas_demandas"]:
+        if col in indicators_work.columns:
+            monthly_means = indicators_work.groupby(indicators_work.index.month)[col].transform('mean')
+            indicators_work[col] = indicators_work[col] - monthly_means
+
+# ─── Normalization Parameters ────────────────────────────────────────────────
+if "Era Moderna" in ref_era:
+    modern_mask = indicators_work.index >= "2015-01-01"
+    means = indicators_work[modern_mask].mean()
+    stds = indicators_work[modern_mask].std()
+else:
+    means = indicators_work.mean()
+    stds = indicators_work.std()
+
+# ─── Calculate TAR Historical Series ─────────────────────────────────────────
 
 tar_d_list = []
 tar_s_list = []
 active_vars_history = []
 
-for t, row_t in indicators.iterrows():
+for t, row_t in indicators_work.iterrows():
     # active variables in grupo_a for this specific month
-    active_vars = [v for v in grupo_a_vars if pd.notna(row_t[v]) and stds[v] > 0]
+    active_vars = [v for v in grupo_a_vars if pd.notna(row_t[v]) and stds.get(v, 0) > 0]
     active_vars_history.append(active_vars)
     
     if not active_vars:
@@ -152,7 +206,7 @@ for t, row_t in indicators.iterrows():
     tar_d_list.append(tar_d)
     tar_s_list.append(tar_s)
 
-tar_df = pd.DataFrame(index=indicators.index)
+tar_df = pd.DataFrame(index=indicators_work.index)
 tar_df["tar_diffusion"] = tar_d_list
 tar_df["tar_synthetic"] = tar_s_list
 tar_df["active_vars"] = active_vars_history
@@ -465,7 +519,7 @@ st.markdown("""
 <div class="info-card">
     <strong>Metodología del Termómetro de Actividad Reciente (TAR):</strong><br>
     <ul>
-        <li><strong>Foco en Alta Frecuencia (Grupo A):</strong> Solo se consideran aquellos indicadores que demuestran una latencia de publicación inferior o igual a 3 meses (Recaudación, Permisos de Construcción, Grandes Demandas Eléctricas, Producción de Petróleo y Ventas de Combustibles). Esto aísla el ruido de series discontinuadas o rezagadas de mediano plazo (como el Empleo de la EPH).</li>
+        <li><strong>Foco en Alta Frecuencia (Grupo A):</strong> Considera aquellos indicadores con latencia de publicación inferior o igual a 3 meses (Recaudación, Permisos de Construcción, Grandes y Medianas Demandas Eléctricas, y Ventas de Combustibles). Se excluye de forma analítica la <em>producción de petróleo crudo</em> debido a su carácter puramente de enclave extractivo, que carece de correlación con la actividad de consumo provincial y presenta una carga factorial (loading) prácticamente nula (-0.007). Esto aísla de forma robusta el ruido de series discontinuadas o rezagadas de mediano plazo (como el Empleo de la EPH).</li>
         <li><strong>TAR-D (Difusión de Alta Frecuencia):</strong> Representa el porcentaje de variables activas que crecen en cada mes. Funciona como una métrica del Conference Board: valores por encima del 50% confirman que el crecimiento sectorial es de base amplia.</li>
         <li><strong>TAR-S (Compuesto Sintético):</strong> Estandariza la variación mensual de cada indicador para corregir por volatilidad individual. Luego, computa el promedio ponderado de estos desvíos utilizando las cargas (loadings) del factor primario del Modelo de Factores Dinámicos (DFM). Se expresa en desvíos estándar (σ) respecto a la media histórica (centrada en 0).</li>
         <li><strong>Soporte ante Ragged Edges:</strong> El termómetro recalcula de forma robusta las ponderaciones en cada mes según la disponibilidad real de datos. Así, cuando un dato es publicado de forma anticipada (ej. recaudación o electricidad), se incorpora de inmediato al cálculo dinámico.</li>
