@@ -1,0 +1,99 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install ruff mypy
+      - name: Ruff check
+        run: ruff check .
+      - name: Ruff format
+        run: ruff format --check .
+
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install mypy pydantic pandas numpy plotly streamlit types-requests
+      - name: Mypy
+        run: mypy src/ apps/ scripts/ --ignore-missing-imports --no-strict-optional
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pandas numpy pyarrow
+      - name: Run tests
+        run: |
+          if [ -d "tests" ]; then
+            pytest tests/ -v
+          else
+            echo "No tests directory found, skipping"
+          fi
+
+  dashboard-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install streamlit plotly pandas pyarrow
+      - name: Syntax check all pages
+        run: |
+          python -c "
+          import ast, sys
+          from pathlib import Path
+          errors = []
+          for f in Path('apps').rglob('*.py'):
+              if '__pycache__' not in str(f):
+                  try:
+                      ast.parse(f.read_text(encoding='utf-8'))
+                  except SyntaxError as e:
+                      errors.append(f'{f}: {e}')
+          if errors:
+              for e in errors:
+                  print(f'ERROR: {e}')
+              sys.exit(1)
+          print('All pages pass syntax check')
+          "
+      - name: Import check
+        run: |
+          python -c "
+          from tdf_pipeline.reporting.design_system import COLORS, CHART_DESCRIPTIONS, GLOSSARY
+          from tdf_pipeline.reporting.charts import create_imaef_chart, create_nowcast_chart
+          from tdf_pipeline.reporting.advanced_charts import create_fan_chart, create_gauge_chart
+          print('All imports OK')
+          "

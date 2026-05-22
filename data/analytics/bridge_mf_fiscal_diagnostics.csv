@@ -1,0 +1,2 @@
+r_squared,n_obs,alpha,residual_std,features,coefficients,intercept
+0.8569567379756108,9,0.1,0.03814036886531299,"['demanda_interna', 'industria_hidrocarburos', 'turismo', 'demanda_interna_lag1', 'industria_hidrocarburos_lag1', 'turismo_lag1', 'gasto']","{'demanda_interna': 0.15012634075867698, 'industria_hidrocarburos': -0.008686568363026913, 'turismo': 0.053458355389963595, 'demanda_interna_lag1': -0.0710262386941855, 'industria_hidrocarburos_lag1': 0.04461743813100755, 'turismo_lag1': 0.0400430951486409, 'gasto': -0.00463892654935562}",0.025886200641125755

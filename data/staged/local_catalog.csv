@@ -1,0 +1,1066 @@
+source_file,source_dataset,sheet,series_id,series_name,canonical_series_name,unit,freq,geo_level,date_min,date_max,n_obs,n_missing
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:B,PATAGONIA Nivel General,patagonia nivel general,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:C,PATAGONIA Nivel General,patagonia nivel general,var ia %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:D,PATAGONIA Nivel General,patagonia nivel general,var acum %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:E,PATAGONIA Alimentos y bebidas no alcohólicas,patagonia alimentos y bebidas no alcohlicas,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:F,PATAGONIA Bebidas alcohólicas y tabaco,patagonia bebidas alcohlicas y tabaco,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:G,PATAGONIA Prendas de vestir y calzado,patagonia prendas de vestir y calzado,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:H,PATAGONIA Vivienda. agua. electricidad y otros combustibles,patagonia vivienda agua electricidad y otros combustibles,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:I,PATAGONIA Equipamiento y mantenimiento del hogar,patagonia equipamiento y mantenimiento del hogar,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:J,PATAGONIA Salud,patagonia salud,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:K,PATAGONIA Transporte,patagonia transporte,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:L,PATAGONIA Comunicación,patagonia comunicacin,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:M,PATAGONIA Recreación y cultura,patagonia recreacin y cultura,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:N,PATAGONIA Educación,patagonia educacin,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:O,PATAGONIA Restaurantes y hoteles,patagonia restaurantes y hoteles,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_1,BEM_1,BEM_1:P,PATAGONIA Bienes y servicios varios,patagonia bienes y servicios varios,var mensual %,M,patagonia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_2,BEM_2,BEM_2:B,CBA 0 var mensual,cba 0 var mensual,%,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_2,BEM_2,BEM_2:C,CBA 0 var ia,cba 0 var ia,%,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_2,BEM_2,BEM_2:D,CBA,cba,pesos,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_2,BEM_2,BEM_2:E,CBA0Hogar 1,cba0hogar 1,pesos,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_2,BEM_2,BEM_2:F,CBA0Hogar 2,cba0hogar 2,pesos,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_2,BEM_2,BEM_2:G,CBA0Hogar 3,cba0hogar 3,pesos,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_3,BEM_3,BEM_3:B,CBT 0 var mensual,cbt 0 var mensual,%,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_3,BEM_3,BEM_3:C,CBT 0 var ia,cbt 0 var ia,%,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_3,BEM_3,BEM_3:D,CBT,cbt,pesos,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_3,BEM_3,BEM_3:E,CBT0Hogar 1,cbt0hogar 1,pesos,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_3,BEM_3,BEM_3:F,CBT0Hogar 2,cbt0hogar 2,pesos,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_3,BEM_3,BEM_3:G,CBT0Hogar 3,cbt0hogar 3,pesos,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,BEM_4,BEM_4,BEM_4:B,t10tasa actividad,t10tasa actividad,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,BEM_4,BEM_4,BEM_4:C,t10tasa empleo,t10tasa empleo,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,BEM_4,BEM_4,BEM_4:D,t10tasa desocupacion,t10tasa desocupacion,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,BEM_4,BEM_4,BEM_4:E,t10tasa subocupacion,t10tasa subocupacion,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,BEM_4,BEM_4,BEM_4:F,PEA,pea,miles,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,BEM_5,BEM_5,BEM_5:B,Impuesto ingresos brutos,impuesto ingresos brutos,pesos,M,provincial,2023-02-01,2026-03-01,38,0
+datos_informes_R.xlsx,BEM_5,BEM_5,BEM_5:C,Convenio multilateral,convenio multilateral,pesos,M,provincial,2023-02-01,2026-03-01,38,0
+datos_informes_R.xlsx,BEM_5,BEM_5,BEM_5:D,Impuesto de sellos,impuesto de sellos,pesos,M,provincial,2023-02-01,2026-03-01,38,0
+datos_informes_R.xlsx,BEM_5,BEM_5,BEM_5:E,Impuesto inmobiliario,impuesto inmobiliario,pesos,M,provincial,2023-02-01,2026-03-01,38,0
+datos_informes_R.xlsx,BEM_5,BEM_5,BEM_5:F,Regalias,regalias,pesos,M,provincial,2023-02-01,2026-03-01,38,0
+datos_informes_R.xlsx,BEM_5,BEM_5,BEM_5:G,Derechos,derechos,pesos,M,provincial,2023-02-01,2026-03-01,38,0
+datos_informes_R.xlsx,BEM_5,BEM_5,BEM_5:H,Fondos,fondos,pesos,M,provincial,2023-02-01,2026-03-01,38,0
+datos_informes_R.xlsx,BEM_5,BEM_5,BEM_5:I,Otros ingresos,otros ingresos,pesos,M,provincial,2023-02-01,2026-03-01,38,0
+datos_informes_R.xlsx,BEM_6,BEM_6,BEM_6:B,t10Petróleo Crudo,t10petrleo crudo,m3,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,BEM_6,BEM_6,BEM_6:C,t10Gas Natural,t10gas natural,miles m3,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:B,Confeccionista0Empleo,confeccionista0empleo,personas,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:C,Electrónica0Empleo,electrnica0empleo,personas,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:D,Plástica0Empleo,plstica0empleo,personas,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:E,Textil0Empleo,textil0empleo,personas,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:F,Pesquera0Empleo,pesquera0empleo,personas,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:G,Otras0Empleo,otras0empleo,personas,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:H,Confeccionista0Produccion,confeccionista0produccion,unidades,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:I,Confeccionista0Produccion,confeccionista0produccion,kilos,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:J,Electrónica0Producción,electrnica0produccin,unidades,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:K,Pesquera0Producción,pesquera0produccin,kilos,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:L,Plástica0Producción,plstica0produccin,kilos,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:M,Plástica0Producción,plstica0produccin,unidades,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:N,Textil0Producción,textil0produccin,kilos,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:O,Textil0Producción,textil0produccin,metros lineales,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:P,Otras0Producción,otras0produccin,kilos,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:Q,Otras0Producción,otras0produccin,litros,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_7,BEM_7,BEM_7:R,Otras0Producción,otras0produccin,unidades,M,provincial,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_8,BEM_8,BEM_8:B,Cont nvas Permisos USH,cont nvas permisos ush,cantidad,M,ushuaia,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_8,BEM_8,BEM_8:C,Cont nvas Sup USH,cont nvas sup ush,m2,M,ushuaia,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_8,BEM_8,BEM_8:D,Ampliaciones Permisos USH,ampliaciones permisos ush,cantidad,M,ushuaia,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_8,BEM_8,BEM_8:E,Ampliaciones Sup USH,ampliaciones sup ush,m2,M,ushuaia,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_8,BEM_8,BEM_8:F,Const Nvas0  Univivienda 0 Sup USH,const nvas0 univivienda 0 sup ush,m2,M,ushuaia,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_8,BEM_8,BEM_8:G,Const Nvas 0Multivivienda 0 Sup USH,const nvas 0multivivienda 0 sup ush,m2,M,ushuaia,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_8,BEM_8,BEM_8:H,Const Nvas 0Otros destinos 0 Sup USH,const nvas 0otros destinos 0 sup ush,m2,M,ushuaia,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_9,BEM_9,BEM_9:B,Cont nvas Permisos RGA,cont nvas permisos rga,cantidad,M,rio_grande,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_9,BEM_9,BEM_9:C,Cont nvas Sup RGA,cont nvas sup rga,m2,M,rio_grande,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_9,BEM_9,BEM_9:D,Ampliaciones Permisos RGA,ampliaciones permisos rga,cantidad,M,rio_grande,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_9,BEM_9,BEM_9:E,Ampliaciones Sup RGA,ampliaciones sup rga,m2,M,rio_grande,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_9,BEM_9,BEM_9:F,Const Nvas0  Univivienda 0 Sup RGA,const nvas0 univivienda 0 sup rga,m2,M,rio_grande,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_9,BEM_9,BEM_9:G,Const Nvas 0Multivivienda 0 Sup RGA,const nvas 0multivivienda 0 sup rga,m2,M,rio_grande,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_9,BEM_9,BEM_9:H,Const Nvas 0Otros destinos 0 Sup RGA,const nvas 0otros destinos 0 sup rga,m2,M,rio_grande,2023-01-01,2026-03-01,40,0
+datos_informes_R.xlsx,BEM_10,BEM_10,BEM_10:B,USH0Grandes Demandas,ush0grandes demandas,kWh,M,ushuaia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_10,BEM_10,BEM_10:C,USH0Medianas Demandas,ush0medianas demandas,kWh,M,ushuaia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_10,BEM_10,BEM_10:D,USH0Uso Residencial,ush0uso residencial,kWh,M,ushuaia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_10,BEM_10,BEM_10:E,USH0Uso Gral,ush0uso gral,kWh,M,ushuaia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_10,BEM_10,BEM_10:F,USH0Alumbrado Público,ush0alumbrado pblico,kWh,M,ushuaia,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_11,BEM_11,BEM_11:B,TOL0Grandes Demandas,tol0grandes demandas,kWh,M,tolhuin,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_11,BEM_11,BEM_11:C,TOL0Medianas Demandas,tol0medianas demandas,kWh,M,tolhuin,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_11,BEM_11,BEM_11:D,TOL0Uso Residencial,tol0uso residencial,kWh,M,tolhuin,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_11,BEM_11,BEM_11:E,TOL0Uso Gral,tol0uso gral,kWh,M,tolhuin,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_11,BEM_11,BEM_11:F,TOL0Alumbrado Público,tol0alumbrado pblico,kWh,M,tolhuin,2023-01-01,2026-04-01,40,0
+datos_informes_R.xlsx,BEM_12,BEM_12,BEM_12:B,RGA0Grandes Demandas,rga0grandes demandas,kWh,M,rio_grande,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,BEM_12,BEM_12,BEM_12:C,RGA0Medianas Demandas,rga0medianas demandas,kWh,M,rio_grande,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,BEM_12,BEM_12,BEM_12:D,RGA0Uso Residencial,rga0uso residencial,kWh,M,rio_grande,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,BEM_12,BEM_12,BEM_12:E,RGA0Uso Gral,rga0uso gral,kWh,M,rio_grande,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,BEM_12,BEM_12,BEM_12:F,RGA0Alumbrado Público,rga0alumbrado pblico,kWh,M,rio_grande,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:B,Hab disp0USH,hab disp0ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:C,Hab ocu0USH,hab ocu0ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:D,Plazas disp0USH,plazas disp0ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:E,Plazas ocu EXT0USH,plazas ocu ext0ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:F,Plazas ocu ARG0USH,plazas ocu arg0ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:G,Plazas ocu TDF USH,plazas ocu tdf ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:H,Viajeros EXT0USH,viajeros ext0ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:I,Viajeros ARG0USH,viajeros arg0ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:J,Viajeros TDF USH,viajeros tdf ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:K,Estab Hoteleros0USH,estab hoteleros0ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13,BEM_13,BEM_13:L,Estab Parahoteleros0USH,estab parahoteleros0ush,cantidad,M,ushuaia,2023-01-01,2025-11-01,35,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R10,Chaco,chaco,491.4112597487002,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R11,Chubut,chubut,311.37470212305027,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R12,Entre Ríos,entre ros,618.322275779896,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R13,Formosa,formosa,104.7753737001733,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R14,Jujuy,jujuy,129.8624350086655,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R15,La Pampa,la pampa,296.61760723570194,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R16,La Rioja,la rioja,138.71669194107454,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R17,Mendoza,mendoza,860.338631932409,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R18,Misiones,misiones,582.90524805026,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R19,Neuquén,neuqun,196.2693620017331,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R20,Rio Negro,rio negro,596.1866334488734,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R21,Salta,salta,515.0226115684575,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R22,San Juan,san juan,357.12169627383014,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R23,San Luis,san luis,169.70659120450608,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R24,Santa Cruz,santa cruz,436.8100086655113,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R25,Santa Fe,santa fe,1989.256390814558,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R26,Santiago del Estero,santiago del estero,119.53246858752166,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R27,Tierra del Fuego,tierra del fuego,2250.456970320624,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R28,Tucumán,tucumn,271.5305459272097,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R3,Pernoctes Residentes,pernoctes residentes,54495.0,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R4,CABA,caba,23525.760669410745,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R5,Partidos de GBA,partidos de gba,11450.029923093587,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R6,Pcia. Buenos Aires,pcia buenos aires,5043.975032495668,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R7,Catamarca,catamarca,118.05675909878683,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R8,Córdoba,crdoba,3608.1096999566726,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_RES,BEM_13_RES,BEM_13_RES:R9,Corrientes,corrientes,312.8504116117851,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R10,Resto de América Latina,resto de amrica latina,1625.2529371112646,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R11,EEUU y Canadá,eeuu y canad,6465.934346924671,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R12,Alemania,alemania,1275.648168624741,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R13,España,espaa,2389.9402902557013,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R14,Francia,francia,2418.002211472011,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R15,Gran Bretaña,gran bretaa,1246.417000691085,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R16,Italia,italia,1074.5377332411886,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R17,Resto de Europa,resto de europa,3797.713337940567,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R18,Asia,asia,1873.1332411886663,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R19,Resto del Mundo,resto del mundo,3931.0074637180373,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R3,Pernoctes No Residentes,pernoctes no residentes,33838.0,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R4,Bolivia,bolivia,60.800829302004146,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R5,Brasil,brasil,4776.372840359364,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R6,Chile,chile,986.8442294402212,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R7,Paraguay,paraguay,198.7719419488597,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R8,Uruguay,uruguay,1592.5140290255702,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_13_NRES,BEM_13_NRES,BEM_13_NRES:R9,Venezuela,venezuela,125.109398756047,M,provincial,2023-03-01,2025-11-01,33,0
+datos_informes_R.xlsx,BEM_15,BEM_15,BEM_15:B,t10Importaciones,t10importaciones,dolares CIF,M,provincial,2022-01-01,2026-02-01,51,0
+datos_informes_R.xlsx,BEM_15,BEM_15,BEM_15:C,t10Exportaciones,t10exportaciones,dolares FOB,M,provincial,2022-01-01,2026-02-01,51,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:B,Total,total,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:C,Bebidas,bebidas,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:D,Almacén,almacn,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:E,Panadería,panadera,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:F,Lácteos,lcteos,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:G,Carnes,carnes,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:H,Verdulería y Frutería,verdulera y frutera,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:I,Art. Limpieza y Perfumería,art limpieza y perfumera,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:J,Indumentaria0Calzado0Textiles,indumentaria0calzado0textiles,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,BEM_16,BEM_16,BEM_16:K,Otros (calcular total 0 resto),otros calcular total 0 resto,miles de pesos ctes,M,provincial,2023-01-01,2026-02-01,38,0
+datos_informes_R.xlsx,PEP_1,PEP_1,PEP_1:B,t10superficie otorgada,t10superficie otorgada,m2,M,rio_grande,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_1,PEP_1,PEP_1:C,t10patentamiento Automoviles,t10patentamiento automoviles,unidades,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_1,PEP_1,PEP_1:D,t10venta combustible nafta y gas oil,t10venta combustible nafta y gas oil,m3,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_1,PEP_1,PEP_1:E,t10venta gas,t10venta gas,miles m3 9300 Kcal,M,provincial,2023-01-01,2026-03-01,39,1
+datos_informes_R.xlsx,PEP_1,PEP_1,PEP_1:F,t10consumo energia electrica,t10consumo energia electrica,Kwh,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T1,PEP_2_T1,PEP_2_T1:B,t10Ganado sacrificado,t10ganado sacrificado,cabezas,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T1,PEP_2_T1,PEP_2_T1:C,t10Pesca Maritima,t10pesca maritima,tonelada,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_2_T1,PEP_2_T1,PEP_2_T1:D,t10Gas Natural,t10gas natural,miles m3,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T1,PEP_2_T1,PEP_2_T1:E,t10Petróleo Crudo,t10petrleo crudo,m3,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T1,PEP_2_T1,PEP_2_T1:F,"t10forestal 0 Leña, postes, varillas, recasco y madera aserrada",t10forestal 0 lea postes varillas recasco y madera aserrada,m3,M,provincial,2023-01-01,2026-03-01,39,17
+datos_informes_R.xlsx,PEP_2_T1,PEP_2_T1,PEP_2_T1:G,t10mineria 0 turba,t10mineria 0 turba,m3,M,provincial,2023-01-01,2026-03-01,39,17
+datos_informes_R.xlsx,PEP_2_T1,PEP_2_T1,PEP_2_T1:H,t10agua potable,t10agua potable,miles m3,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T2,PEP_2_T2,PEP_2_T2:B,t20Hornos microondas,t20hornos microondas,unidades,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T2,PEP_2_T2,PEP_2_T2:C,t20Aires acondicionados,t20aires acondicionados,unidades,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T2,PEP_2_T2,PEP_2_T2:D,t20Televisores,t20televisores,unidades,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T2,PEP_2_T2,PEP_2_T2:E,t20Celulares,t20celulares,unidades,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T2,PEP_2_T2,PEP_2_T2:F,t20Confeccionista,t20confeccionista,unidades,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T2,PEP_2_T2,PEP_2_T2:G,t20Plástica  Preformas PET,t20plstica preformas pet,unidades,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_2_T2,PEP_2_T2,PEP_2_T2:H,t20Textil,t20textil,kg,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_3,PEP_3,PEP_3:B,t10visitantes al Parque,t10visitantes al parque,cantidad (unidades),M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,PEP_3,PEP_3,PEP_3:D,t10pasajeros en vuelos,t10pasajeros en vuelos,cantidad (unidades),M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,PEP_3,PEP_3,PEP_3:E,t10plazas disponibles,t10plazas disponibles,cantidad (unidades),M,provincial,2023-01-01,2025-12-01,36,1
+datos_informes_R.xlsx,PEP_3,PEP_3,PEP_3:F,t10pernoctes,t10pernoctes,cantidad (unidades),M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,PEP_4,PEP_4,PEP_4:B,t10Importaciones,t10importaciones,dolares CIF,M,provincial,2022-01-01,2026-02-01,51,0
+datos_informes_R.xlsx,PEP_4,PEP_4,PEP_4:C,t10Exportaciones,t10exportaciones,dolares FOB,M,provincial,2022-01-01,2026-02-01,51,0
+datos_informes_R.xlsx,PEP_4,PEP_4,PEP_4:D,t10Expo0PP,t10expo0pp,dolares FOB,M,provincial,2022-01-01,2026-02-01,51,0
+datos_informes_R.xlsx,PEP_4,PEP_4,PEP_4:E,t10Expo0MOA,t10expo0moa,dolares FOB,M,provincial,2022-01-01,2026-02-01,51,0
+datos_informes_R.xlsx,PEP_4,PEP_4,PEP_4:F,t10Expo0MOI,t10expo0moi,dolares FOB,M,provincial,2022-01-01,2026-02-01,51,0
+datos_informes_R.xlsx,PEP_4,PEP_4,PEP_4:G,t10Expo0CyE,t10expo0cye,dolares FOB,M,provincial,2022-01-01,2026-02-01,51,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R10,Bulgaria,bulgaria,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,1
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R11,Canadá,canad,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R12,Chile,chile,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R13,China,china,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R14,Colombia,colombia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R15,Corea del Sur,corea del sur,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R16,Costa de Marfil,costa de marfil,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,1
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R17,Emiratos Árabes Unidos,emiratos rabes unidos,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R18,Dinamarca,dinamarca,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R19,Eslovaquia,eslovaquia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R20,España,espaa,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R21,Estados Unidos,estados unidos,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R22,Estonia,estonia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R23,Finlandia,finlandia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R24,Francia,francia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R25,Georgia,georgia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R26,Ghana,ghana,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R27,Grecia,grecia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R28,Hungría,hungra,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R29,Indeterminado,indeterminado,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R3,Alemania,alemania,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R30,India,india,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R31,Indonesia,indonesia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R32,Italia,italia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,1
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R33,Japón,japn,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R34,Kazajstán,kazajstn,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,1
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R35,Kenya,kenya,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R36,Letonia,letonia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R37,Líbano,lbano,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R38,Liberia,liberia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R39,Lituania,lituania,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R4,Australia,australia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R40,Malasia,malasia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R41,México,mxico,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R42,Moldavia,moldavia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R43,Montenegro,montenegro,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R44,Nicaragua,nicaragua,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R45,Nigeria,nigeria,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R46,Noruega,noruega,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R47,Omán,omn,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R48,Países Bajos,pases bajos,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R49,Paraguay,paraguay,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R5,Azerbaiyán,azerbaiyn,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R50,Perú,per,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R51,Polonia,polonia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R52,Portugal,portugal,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R53,Reino Unido,reino unido,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R54,R. Dominicana,r dominicana,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R55,República Checa,repblica checa,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R56,Rumania,rumania,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R57,Rusia,rusia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R58,Santa Lucía,santa luca,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R59,Serbia,serbia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R6,Bélgica,blgica,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R60,Sierra Leona,sierra leona,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R61,Singapur,singapur,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R62,Sudáfrica,sudfrica,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R63,Suecia,suecia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R64,Suiza,suiza,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R65,Tailandia,tailandia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R66,Taiwan,taiwan,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,1
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R67,Tayikistán,tayikistn,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R68,Ucrania,ucrania,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R69,Uruguay,uruguay,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R7,Bielorrusia,bielorrusia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R70,Venezuela,venezuela,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R71,Vietnam,vietnam,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R72,Guatemala,guatemala,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R73,Austria,austria,,M,provincial,2023-01-01,2026-03-01,39,11
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R8,Bosnia,bosnia,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_4_exp,PEP_4_exp,PEP_4_exp:R9,Brasil,brasil,FOB dolares,M,provincial,2023-01-01,2026-03-01,39,1
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R10,Austria,austria,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R100,Pakistán,pakistn,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R101,Panamá,panam,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R102,Paraguay,paraguay,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R103,Perú,per,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R104,Polonia,polonia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R105,Portugal,portugal,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R106,Qatar,qatar,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R107,Reino Unido,reino unido,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R108,R. Dominicana,r dominicana,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R109,República Checa,repblica checa,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R11,Azerbaiyán,azerbaiyn,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R110,Resto (América),resto amrica,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R111,Resto (Asia),resto asia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R112,Resto (Europa),resto europa,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R113,Rumania,rumania,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R114,Rusia,rusia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R115,Samoa,samoa,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R116,San Marino,san marino,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R117,Senegal,senegal,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R118,Serbia,serbia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R119,Singapur,singapur,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R12,Bahrein,bahrein,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R120,Siria,siria,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R121,Somalia,somalia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R122,Sri Lanka,sri lanka,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R123,Suazilandia,suazilandia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R124,Sudáfrica,sudfrica,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R125,Suecia,suecia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R126,Suiza,suiza,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R127,Suriname,suriname,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R128,Tailandia,tailandia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R129,Taiwan,taiwan,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R13,Bangladesh,bangladesh,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R130,Timor Oriental,timor oriental,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R131,Tonga,tonga,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R132,Túnez,tnez,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R133,Turkmenistán,turkmenistn,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R134,Turquía,turqua,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R135,Ucrania,ucrania,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R136,Uruguay,uruguay,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R137,Uzbekistán,uzbekistn,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R138,Vanuatu,vanuatu,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R139,Vaticano,vaticano,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R14,Barbados,barbados,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R140,Venezuela,venezuela,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R141,Vietnam,vietnam,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R142,Yemen,yemen,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R143,Zambia,zambia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R15,Bélgica,blgica,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R16,Bielorrusia,bielorrusia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R17,Bolivia,bolivia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R18,Bosnia,bosnia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R19,Botswana,botswana,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R20,Brasil,brasil,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R21,Brunei,brunei,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R22,Bulgaria,bulgaria,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R23,Cabo Verde,cabo verde,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R24,Camboya,camboya,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R25,Camerún,camern,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R26,Canadá,canad,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R27,Chad,chad,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R28,Chile,chile,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R29,China,china,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R3,Afganistán,afganistn,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R30,Chipre,chipre,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R31,Colombia,colombia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R32,Comoras,comoras,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R33,Corea del Sur,corea del sur,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R34,Costa de Marfil,costa de marfil,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R35,Costa Rica,costa rica,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R36,Croacia,croacia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R37,Cuba,cuba,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R38,Dinamarca,dinamarca,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R39,Dominica,dominica,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R4,Albania,albania,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R40,Ecuador,ecuador,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R41,Egipto,egipto,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R42,El Salvador,el salvador,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R43,E. Árabes Unidos,e rabes unidos,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R44,Eslovaquia,eslovaquia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R45,Eslovenia,eslovenia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R46,España,espaa,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R47,Estados Unidos,estados unidos,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R48,Estonia,estonia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R49,Filipinas,filipinas,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R5,Alemania,alemania,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R50,Finlandia,finlandia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R51,Francia,francia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R52,Gambia,gambia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R53,Georgia,georgia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R54,Ghana,ghana,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R55,Grecia,grecia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R56,Guatemala,guatemala,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R57,Honduras,honduras,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R58,Hungría,hungra,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R59,Ind. Continente,ind continente,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R6,Arabia Saudita,arabia saudita,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R60,India,india,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R61,Indonesia,indonesia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R62,Irán,irn,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R63,Iraq,iraq,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R64,Irlanda,irlanda,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R65,Islandia,islandia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R66,Islas Marshall,islas marshall,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R67,Israel,israel,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R68,Italia,italia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R69,Jamaica,jamaica,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R7,Argentina,argentina,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R70,Japón,japn,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R71,Jordania,jordania,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R72,Kuwait,kuwait,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R73,Laos,laos,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R74,Letonia,letonia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R75,Líbano,lbano,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R76,Liechtenstein,liechtenstein,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R77,Lituania,lituania,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R78,Luxemburgo,luxemburgo,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R79,Macedonia,macedonia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R8,Armenia,armenia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R80,Madagascar,madagascar,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R81,Malasia,malasia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R82,Maldivas,maldivas,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R83,Malta,malta,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R84,Marruecos,marruecos,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R85,Mauricio,mauricio,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R86,Mauritania,mauritania,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R87,México,mxico,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R88,Moldavia,moldavia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R89,Mónaco,mnaco,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R9,Australia,australia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R90,Myanmar,myanmar,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R91,Namibia,namibia,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R92,Nepal,nepal,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R93,Nicaragua,nicaragua,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R94,Níger,nger,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R95,Nigeria,nigeria,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R96,Noruega,noruega,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R97,Nueva Zelanda,nueva zelanda,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R98,Omán,omn,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,PEP_4_imp,PEP_4_imp,PEP_4_imp:R99,Países Bajos,pases bajos,CIF dolares,M,provincial,2023-01-01,2026-03-01,39,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R10,CAPÍTULO 08,captulo 08,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R100,CAPÍTULO 99,captulo 99,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R11,CAPÍTULO 09,captulo 09,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R12,CAPÍTULO 10,captulo 10,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R13,CAPÍTULO 11,captulo 11,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R14,CAPÍTULO 12,captulo 12,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R15,CAPÍTULO 13,captulo 13,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R16,CAPÍTULO 14,captulo 14,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R17,CAPÍTULO 15,captulo 15,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R18,CAPÍTULO 16,captulo 16,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R19,CAPÍTULO 17,captulo 17,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R20,CAPÍTULO 18,captulo 18,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R21,CAPÍTULO 19,captulo 19,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R22,CAPÍTULO 20,captulo 20,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R23,CAPÍTULO 21,captulo 21,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R24,CAPÍTULO 22,captulo 22,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R25,CAPÍTULO 23,captulo 23,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R26,CAPÍTULO 24,captulo 24,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R27,CAPÍTULO 25,captulo 25,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R28,CAPÍTULO 26,captulo 26,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R29,CAPÍTULO 27,captulo 27,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R3,CAPÍTULO 01,captulo 01,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R30,CAPÍTULO 28,captulo 28,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R31,CAPÍTULO 29,captulo 29,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R32,CAPÍTULO 30,captulo 30,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R33,CAPÍTULO 31,captulo 31,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R34,CAPÍTULO 32,captulo 32,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R35,CAPÍTULO 33,captulo 33,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R36,CAPÍTULO 34,captulo 34,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R37,CAPÍTULO 35,captulo 35,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R38,CAPÍTULO 36,captulo 36,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R39,CAPÍTULO 37,captulo 37,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R4,CAPÍTULO 02,captulo 02,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R40,CAPÍTULO 38,captulo 38,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R41,CAPÍTULO 39,captulo 39,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R42,CAPÍTULO 40,captulo 40,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R43,CAPÍTULO 41,captulo 41,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R44,CAPÍTULO 42,captulo 42,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R45,CAPÍTULO 43,captulo 43,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R46,CAPÍTULO 44,captulo 44,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R47,CAPÍTULO 45,captulo 45,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R48,CAPÍTULO 46,captulo 46,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R49,CAPÍTULO 47,captulo 47,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R5,CAPÍTULO 03,captulo 03,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R50,CAPÍTULO 48,captulo 48,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R51,CAPÍTULO 49,captulo 49,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R52,CAPÍTULO 50,captulo 50,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R53,CAPÍTULO 51,captulo 51,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R54,CAPÍTULO 52,captulo 52,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R55,CAPÍTULO 53,captulo 53,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R56,CAPÍTULO 54,captulo 54,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R57,CAPÍTULO 55,captulo 55,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R58,CAPÍTULO 56,captulo 56,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R59,CAPÍTULO 57,captulo 57,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R6,CAPÍTULO 04,captulo 04,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R60,CAPÍTULO 58,captulo 58,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R61,CAPÍTULO 59,captulo 59,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R62,CAPÍTULO 60,captulo 60,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R63,CAPÍTULO 61,captulo 61,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R64,CAPÍTULO 62,captulo 62,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R65,CAPÍTULO 63,captulo 63,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R66,CAPÍTULO 64,captulo 64,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R67,CAPÍTULO 65,captulo 65,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R68,CAPÍTULO 66,captulo 66,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R69,CAPÍTULO 67,captulo 67,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R7,CAPÍTULO 05,captulo 05,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R70,CAPÍTULO 68,captulo 68,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R71,CAPÍTULO 69,captulo 69,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R72,CAPÍTULO 70,captulo 70,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R73,CAPÍTULO 71,captulo 71,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R74,CAPÍTULO 72,captulo 72,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R75,CAPÍTULO 73,captulo 73,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R76,CAPÍTULO 74,captulo 74,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R77,CAPÍTULO 75,captulo 75,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R78,CAPÍTULO 76,captulo 76,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R79,CAPÍTULO 78,captulo 78,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R8,CAPÍTULO 06,captulo 06,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R80,CAPÍTULO 79,captulo 79,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R81,CAPÍTULO 80,captulo 80,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R82,CAPÍTULO 81,captulo 81,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R83,CAPÍTULO 82,captulo 82,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R84,CAPÍTULO 83,captulo 83,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R85,CAPÍTULO 84,captulo 84,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R86,CAPÍTULO 85,captulo 85,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R87,CAPÍTULO 86,captulo 86,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R88,CAPÍTULO 87,captulo 87,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R89,CAPÍTULO 88,captulo 88,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R9,CAPÍTULO 07,captulo 07,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R90,CAPÍTULO 89,captulo 89,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R91,CAPÍTULO 90,captulo 90,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R92,CAPÍTULO 91,captulo 91,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R93,CAPÍTULO 92,captulo 92,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R94,CAPÍTULO 93,captulo 93,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R95,CAPÍTULO 94,captulo 94,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R96,CAPÍTULO 95,captulo 95,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R97,CAPÍTULO 96,captulo 96,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R98,CAPÍTULO 97,captulo 97,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_exp,CE_exp,CE_exp:R99,CAPÍTULO 98,captulo 98,FOB dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R10,CAPÍTULO 08,captulo 08,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R100,CAPÍTULO 99,captulo 99,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R11,CAPÍTULO 09,captulo 09,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R12,CAPÍTULO 10,captulo 10,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R13,CAPÍTULO 11,captulo 11,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R14,CAPÍTULO 12,captulo 12,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R15,CAPÍTULO 13,captulo 13,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R16,CAPÍTULO 14,captulo 14,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R17,CAPÍTULO 15,captulo 15,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R18,CAPÍTULO 16,captulo 16,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R19,CAPÍTULO 17,captulo 17,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R20,CAPÍTULO 18,captulo 18,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R21,CAPÍTULO 19,captulo 19,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R22,CAPÍTULO 20,captulo 20,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R23,CAPÍTULO 21,captulo 21,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R24,CAPÍTULO 22,captulo 22,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R25,CAPÍTULO 23,captulo 23,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R26,CAPÍTULO 24,captulo 24,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R27,CAPÍTULO 25,captulo 25,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R28,CAPÍTULO 26,captulo 26,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R29,CAPÍTULO 27,captulo 27,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R3,CAPÍTULO 01,captulo 01,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R30,CAPÍTULO 28,captulo 28,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R31,CAPÍTULO 29,captulo 29,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R32,CAPÍTULO 30,captulo 30,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R33,CAPÍTULO 31,captulo 31,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R34,CAPÍTULO 32,captulo 32,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R35,CAPÍTULO 33,captulo 33,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R36,CAPÍTULO 34,captulo 34,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R37,CAPÍTULO 35,captulo 35,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R38,CAPÍTULO 36,captulo 36,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R39,CAPÍTULO 37,captulo 37,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R4,CAPÍTULO 02,captulo 02,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R40,CAPÍTULO 38,captulo 38,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R41,CAPÍTULO 39,captulo 39,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R42,CAPÍTULO 40,captulo 40,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R43,CAPÍTULO 41,captulo 41,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R44,CAPÍTULO 42,captulo 42,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R45,CAPÍTULO 43,captulo 43,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R46,CAPÍTULO 44,captulo 44,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R47,CAPÍTULO 45,captulo 45,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R48,CAPÍTULO 46,captulo 46,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R49,CAPÍTULO 47,captulo 47,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R5,CAPÍTULO 03,captulo 03,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R50,CAPÍTULO 48,captulo 48,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R51,CAPÍTULO 49,captulo 49,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R52,CAPÍTULO 50,captulo 50,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R53,CAPÍTULO 51,captulo 51,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R54,CAPÍTULO 52,captulo 52,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R55,CAPÍTULO 53,captulo 53,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R56,CAPÍTULO 54,captulo 54,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R57,CAPÍTULO 55,captulo 55,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R58,CAPÍTULO 56,captulo 56,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R59,CAPÍTULO 57,captulo 57,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R6,CAPÍTULO 04,captulo 04,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R60,CAPÍTULO 58,captulo 58,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R61,CAPÍTULO 59,captulo 59,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R62,CAPÍTULO 60,captulo 60,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R63,CAPÍTULO 61,captulo 61,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R64,CAPÍTULO 62,captulo 62,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R65,CAPÍTULO 63,captulo 63,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R66,CAPÍTULO 64,captulo 64,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R67,CAPÍTULO 65,captulo 65,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R68,CAPÍTULO 66,captulo 66,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R69,CAPÍTULO 67,captulo 67,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R7,CAPÍTULO 05,captulo 05,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R70,CAPÍTULO 68,captulo 68,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R71,CAPÍTULO 69,captulo 69,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R72,CAPÍTULO 70,captulo 70,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R73,CAPÍTULO 71,captulo 71,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R74,CAPÍTULO 72,captulo 72,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R75,CAPÍTULO 73,captulo 73,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R76,CAPÍTULO 74,captulo 74,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R77,CAPÍTULO 75,captulo 75,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R78,CAPÍTULO 76,captulo 76,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R79,CAPÍTULO 78,captulo 78,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R8,CAPÍTULO 06,captulo 06,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R80,CAPÍTULO 79,captulo 79,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R81,CAPÍTULO 80,captulo 80,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R82,CAPÍTULO 81,captulo 81,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R83,CAPÍTULO 82,captulo 82,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R84,CAPÍTULO 83,captulo 83,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R85,CAPÍTULO 84,captulo 84,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R86,CAPÍTULO 85,captulo 85,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R87,CAPÍTULO 86,captulo 86,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R88,CAPÍTULO 87,captulo 87,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R89,CAPÍTULO 88,captulo 88,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R9,CAPÍTULO 07,captulo 07,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R90,CAPÍTULO 89,captulo 89,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R91,CAPÍTULO 90,captulo 90,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R92,CAPÍTULO 91,captulo 91,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R93,CAPÍTULO 92,captulo 92,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R94,CAPÍTULO 93,captulo 93,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R95,CAPÍTULO 94,captulo 94,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R96,CAPÍTULO 95,captulo 95,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R97,CAPÍTULO 96,captulo 96,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R98,CAPÍTULO 97,captulo 97,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,CE_imp,CE_imp,CE_imp:R99,CAPÍTULO 98,captulo 98,CIF dolares,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R10,t70Puestos asalariados G  0 totales,t70puestos asalariados g 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R11,t70Puestos asalariados H  0 totales,t70puestos asalariados h 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R12,t70Puestos asalariados I  0 totales,t70puestos asalariados i 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R13,t70Puestos asalariados J  0 totales,t70puestos asalariados j 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R14,t70Puestos asalariados K  0 totales,t70puestos asalariados k 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R15,t70Puestos asalariados M  0 totales,t70puestos asalariados m 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R16,t70Puestos asalariados N  0 totales,t70puestos asalariados n 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R17,t70Puestos asalariados O  0 totales,t70puestos asalariados o 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R3,t20Puesto trabajo asalariados privados,t20puesto trabajo asalariados privados,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R4,t70Puestos asalariados A  0 totales,t70puestos asalariados a 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R5,t70Puestos asalariados B  0 totales,t70puestos asalariados b 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R6,t70Puestos asalariados C  0 totales,t70puestos asalariados c 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R7,t70Puestos asalariados D  0 totales,t70puestos asalariados d 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R8,t70Puestos asalariados E  0 totales,t70puestos asalariados e 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_puestos,PEP_5_puestos,PEP_5_puestos:R9,t70Puestos asalariados F  0 totales,t70puestos asalariados f 0 totales,cantidad unid,Q,provincial,2022-01-01,2025-01-01,13,0
+datos_informes_R.xlsx,PEP_5_internet,PEP_5_internet,PEP_5_internet:B,t50internet acceso residencial,t50internet acceso residencial,cantidad,M,provincial,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,PEP_5_internet,PEP_5_internet,PEP_5_internet:C,t50internet acceso organizacional,t50internet acceso organizacional,cantidad,M,rio_grande,2023-01-01,2025-12-01,36,0
+datos_informes_R.xlsx,PEP_5_salarios,PEP_5_salarios,PEP_5_salarios:B,Remuneración promedio privados,remuneracin promedio privados,pesos corrientes,M,provincial,2023-01-01,2026-03-01,39,3
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:B,t10tasa actividad,t10tasa actividad,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:C,t10tasa empleo,t10tasa empleo,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:D,t10tasa desocupacion,t10tasa desocupacion,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:E,t10tasa subocupacion,t10tasa subocupacion,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:F,t10tasa subocupacion demandante,t10tasa subocupacion demandante,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:G,t10tasa subocupacion no demandante,t10tasa subocupacion no demandante,%,Q,provincial,2020-10-01,2025-10-01,21,0
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:H,t30ingreso per capita familiar,t30ingreso per capita familiar,pesos,Q,provincial,2020-10-01,2025-10-01,21,1
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:I,t30brecha IPF mediana,t30brecha ipf mediana,,Q,provincial,2020-10-01,2025-10-01,21,2
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:J,t30coeficiente de gini,t30coeficiente de gini,,Q,provincial,2020-10-01,2025-10-01,21,2
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:K,t60ocupados primaria completa,t60ocupados primaria completa,%,Q,provincial,2020-10-01,2025-10-01,21,2
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:L,t60ocupados primaria incompleta,t60ocupados primaria incompleta,%,Q,provincial,2020-10-01,2025-10-01,21,2
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:M,t60ocupados secundaria completa,t60ocupados secundaria completa,%,Q,provincial,2020-10-01,2025-10-01,21,2
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:N,t60ocupados secundaria incompleta,t60ocupados secundaria incompleta,%,Q,provincial,2020-10-01,2025-10-01,21,2
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:O,t60ocupados superior completa,t60ocupados superior completa,%,Q,provincial,2020-10-01,2025-10-01,21,2
+datos_informes_R.xlsx,PEP_5_t,PEP_5_t,PEP_5_t:P,t60ocupados superior incompleta,t60ocupados superior incompleta,%,Q,provincial,2020-10-01,2025-10-01,21,2
+datos_informes_R.xlsx,PEP_5_s,PEP_5_s,PEP_5_s:B,t40hogares pobres,t40hogares pobres,%,S,provincial,2021-01-01,2025-07-01,10,0
+datos_informes_R.xlsx,PEP_5_s,PEP_5_s,PEP_5_s:C,t40hogares indigentes,t40hogares indigentes,%,S,provincial,2021-01-01,2025-07-01,10,0
+datos_informes_R.xlsx,PEP_6,PEP_6,PEP_6:B,t10Tributarios nacionales * RON,t10tributarios nacionales  ron,millones de pesos,Q,nacional,2022-10-01,2025-10-01,13,1
+datos_informes_R.xlsx,PEP_6,PEP_6,PEP_6:C,t10Transferencias corrientes,t10transferencias corrientes,millones de pesos,Q,provincial,2022-10-01,2025-10-01,13,1
+datos_informes_R.xlsx,PEP_6,PEP_6,PEP_6:D,t10Transferencias de capital,t10transferencias de capital,millones de pesos,Q,provincial,2022-10-01,2025-10-01,13,1
+datos_informes_R.xlsx,PEP_6,PEP_6,PEP_6:E,t10Ingresos tributarios,t10ingresos tributarios,pesos,Q,provincial,2022-10-01,2025-10-01,13,0
+datos_informes_R.xlsx,PEP_6,PEP_6,PEP_6:F,t10Otros ingresos,t10otros ingresos,pesos,Q,provincial,2022-10-01,2025-10-01,13,0
+datos_informes_R.xlsx,PEP_6,PEP_6,PEP_6:G,t10Regalias,t10regalias,pesos,Q,provincial,2022-10-01,2025-10-01,13,0
+datos_informes_R.xlsx,PEP_6,PEP_6,PEP_6:H,t10Derechos,t10derechos,pesos,Q,provincial,2022-10-01,2025-10-01,13,0
+datos_informes_R.xlsx,PEP_6,PEP_6,PEP_6:I,t10Fondos,t10fondos,pesos,Q,provincial,2022-10-01,2025-10-01,13,0
+datos_informes_R.xlsx,PEP_6_Ing_prov,PEP_6_Ing_prov,PEP_6_Ing_prov:C,Ing Trib,ing trib,2303730200,M,provincial,2023-02-01,2026-01-01,36,0
+datos_informes_R.xlsx,PEP_6_Ing_prov,PEP_6_Ing_prov,PEP_6_Ing_prov:D,Otros Ing,otros ing,721489158,M,provincial,2023-02-01,2026-01-01,36,0
+datos_informes_R.xlsx,PEP_6_Ing_prov,PEP_6_Ing_prov,PEP_6_Ing_prov:E,Regalias,regalias,795299641,M,provincial,2023-02-01,2026-01-01,36,0
+datos_informes_R.xlsx,PEP_6_Ing_prov,PEP_6_Ing_prov,PEP_6_Ing_prov:F,Derechos,derechos,38578761.5,M,provincial,2023-02-01,2026-01-01,36,0
+datos_informes_R.xlsx,PEP_6_Ing_prov,PEP_6_Ing_prov,PEP_6_Ing_prov:G,Fondos,fondos,1135115789,M,provincial,2023-02-01,2026-01-01,36,0
+datos_informes_R.xlsx,PEP_7,PEP_7,PEP_7:B,t10Depósitos sec pub no financiero,t10depsitos sec pub no financiero,miles de pesos,Q,provincial,2022-03-31,2025-12-31,16,0
+datos_informes_R.xlsx,PEP_7,PEP_7,PEP_7:C,t10Depósitos sec priv no financiero,t10depsitos sec priv no financiero,miles de pesos,Q,provincial,2022-03-31,2025-12-31,16,0
+datos_informes_R.xlsx,PEP_7,PEP_7,PEP_7:D,t10Depósitos Moneda Extranjera,t10depsitos moneda extranjera,miles de pesos,Q,provincial,2022-03-31,2025-12-31,16,0
+datos_informes_R.xlsx,PEP_7,PEP_7,PEP_7:E,t10Préstamos sec pub no financiero,t10prstamos sec pub no financiero,miles de pesos,Q,provincial,2022-03-31,2025-12-31,16,0
+datos_informes_R.xlsx,PEP_7,PEP_7,PEP_7:F,t10Préstamos sec priv no financiero,t10prstamos sec priv no financiero,miles de pesos,Q,provincial,2022-03-31,2025-12-31,16,0
+datos_informes_R.xlsx,PEP_7,PEP_7,PEP_7:G,t10Préstamos Moneda Extranjera,t10prstamos moneda extranjera,miles de pesos,Q,provincial,2022-03-31,2025-12-31,16,0
+datos_informes_R.xlsx,PEP_8,PEP_8,PEP_8:B,t10NG 0 var mensual % Patagonia,t10ng 0 var mensual % patagonia,%,M,patagonia,2023-01-01,2026-03-01,39,2
+datos_informes_R.xlsx,PEP_8,PEP_8,PEP_8:C,t10NG 0 var mensual % Nacion,t10ng 0 var mensual % nacion,%,M,nacional,2023-01-01,2026-03-01,39,2
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R10,Derechos de importación,derechos de importacin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R11,Impuestos a los productos netos de subsidios,impuestos a los productos netos de subsidios,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R12,Ingresos Brutos,ingresos brutos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R13,VALOR BRUTO DE LA PRODUCCIONpb,valor bruto de la produccionpb,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R14,A,a,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R15,Cultivos agrícolas,cultivos agrcolas,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R16,Cría de animales,cra de animales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R17,Servicios agropecuarios,servicios agropecuarios,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R18,"Silvicultura, extracción de madera",silvicultura extraccin de madera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R19,B,b,PESCA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R20,C,c,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R21,"Extracción de carbón y lignito, extracción de turba",extraccin de carbn y lignito extraccin de turba,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R22,Extraccion de petroleo crudo y gas natural,extraccion de petroleo crudo y gas natural,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R23,"Actividades  de servicios relacionadas con la extraccion de petroleo y gas, excepto las actividades de prospeccion",actividades de servicios relacionadas con la extraccion de petroleo y gas excepto las actividades de prospeccion,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R24,"Extraccion de piedra, arena y arcillas",extraccion de piedra arena y arcillas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R25,0,0,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R26,D,d,INDUSTRIA MANUFACTURERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R27,Alimentos y Bebidas,alimentos y bebidas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R28,"Fabricación de productos textiles, confecciones y cueros",fabricacin de productos textiles confecciones y cueros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R29,"Madera, elaboración y productos de la madera y Ss de impresión",madera elaboracin y productos de la madera y ss de impresin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R30,"Químicos, plásticos, caucho y minerales no metálicos",qumicos plsticos caucho y minerales no metlicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R31,Fabricación de productos para el hogar,fabricacin de productos para el hogar,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R32,Fabricación de productos electrónicos,fabricacin de productos electrnicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R33,Resto de la industria,resto de la industria,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R34,E,e,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R35,Electricidad,electricidad,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R36,Gas,gas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R37,Agua y Cloacas,agua y cloacas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R38,F,f,CONSTRUCCION,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R39,Pública,pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R40,Privada,privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R41,G,g,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R42,Venta de automotores y combustibles,venta de automotores y combustibles,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R43,Venta Comercio Mayorista,venta comercio mayorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R44,Venta Comercio Minorista,venta comercio minorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R45,H,h,HOTELES Y RESTAURANTES,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R46,Hoteles ; campamentos y otros tipos de hospedaje temporal,hoteles  campamentos y otros tipos de hospedaje temporal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R47,"Restaurantes, bares y cantinas",restaurantes bares y cantinas,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R48,I,i,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R49,Ss de Transporte y Almacenamiento,ss de transporte y almacenamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R50,Ss de Correos y Telecomunicaciones,ss de correos y telecomunicaciones,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R51,J,j,INTERMEDIACION FINANCIERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R52,Ss de Intermediación Financiera,ss de intermediacin financiera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R53,Ss de Seguros,ss de seguros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R54,K,k,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R55,Ss Inmobiliarios y de Alquiler,ss inmobiliarios y de alquiler,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R56,Ss a las Empresas,ss a las empresas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R57,L,l,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R58,* Gobierno nacional, gobierno nacional,,A,nacional,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R59,* Gobierno provincial, gobierno provincial,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R6,CLANAE,clanae,Descripción,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R60,* Gobierno municipal, gobierno municipal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R61,M,m,ENSEÑANZA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R62,* Instrucción - Sector Público, instruccin sector pblico,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R63,* Instrucción - Sector Privado:, instruccin sector privado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R64,N,n,SERVICIOS SOCIALES Y DE SALUD,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R65,Salud Pública,salud pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R66,Salud Privada,salud privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R67,O,o,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R68,Servicios de Saneamiento,servicios de saneamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R69,Servicios de Asociaciones n.c.p.,servicios de asociaciones ncp,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R70,Servicios Personales,servicios personales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R71,P,p,SERVICIOS DOMESTICO,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R72,Servicios personales y de los hogares,servicios personales y de los hogares,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R8,VALOR BRUTO DE LA PRODUCCIONpm,valor bruto de la produccionpm,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPk,VBPk,VBPk:R9,Impuesto al Valor Agregado,impuesto al valor agregado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R13,CONSUMO INTERMEDIOpc,consumo intermediopc,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R14,A,a,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R15,Cultivos agrícolas,cultivos agrcolas,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R16,Cría de animales,cra de animales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R17,Servicios agropecuarios,servicios agropecuarios,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R18,"Silvicultura, extracción de madera",silvicultura extraccin de madera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R19,B,b,PESCA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R20,C,c,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R21,"Extracción de carbón y lignito, extracción de turba",extraccin de carbn y lignito extraccin de turba,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R22,Extraccion de petroleo crudo y gas natural,extraccion de petroleo crudo y gas natural,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R23,"Actividades  de servicios relacionadas con la extraccion de petroleo y gas, excepto las actividades de prospeccion",actividades de servicios relacionadas con la extraccion de petroleo y gas excepto las actividades de prospeccion,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R24,"Extraccion de piedra, arena y arcillas",extraccion de piedra arena y arcillas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R25,0,0,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R26,D,d,INDUSTRIA MANUFACTURERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R27,Alimentos y Bebidas,alimentos y bebidas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R28,"Fabricación de productos textiles, confecciones y cueros",fabricacin de productos textiles confecciones y cueros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R29,"Madera, elaboración y productos de la madera y Ss de impresión",madera elaboracin y productos de la madera y ss de impresin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R30,"Químicos, plásticos, caucho y minerales no metálicos",qumicos plsticos caucho y minerales no metlicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R31,Fabricación de productos para el hogar,fabricacin de productos para el hogar,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R32,Fabricación de productos electrónicos,fabricacin de productos electrnicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R33,Resto de la industria,resto de la industria,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R34,E,e,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R35,Electricidad,electricidad,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R36,Gas,gas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R37,Agua y Cloacas,agua y cloacas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R38,F,f,CONSTRUCCION,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R39,Pública,pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R40,Privada,privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R41,G,g,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R42,Venta de automotores y combustibles,venta de automotores y combustibles,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R43,Venta Comercio Mayorista,venta comercio mayorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R44,Venta Comercio Minorista,venta comercio minorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R45,H,h,HOTELES Y RESTAURANTES,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R46,Hoteles ; campamentos y otros tipos de hospedaje temporal,hoteles  campamentos y otros tipos de hospedaje temporal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R47,"Restaurantes, bares y cantinas",restaurantes bares y cantinas,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R48,I,i,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R49,Ss de Transporte y Almacenamiento,ss de transporte y almacenamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R50,Ss de Correos y Telecomunicaciones,ss de correos y telecomunicaciones,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R51,J,j,INTERMEDIACION FINANCIERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R52,Ss de Intermediación Financiera,ss de intermediacin financiera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R53,Ss de Seguros,ss de seguros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R54,K,k,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R55,Ss Inmobiliarios y de Alquiler,ss inmobiliarios y de alquiler,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R56,Ss a las Empresas,ss a las empresas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R57,L,l,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R58,* Gobierno nacional, gobierno nacional,,A,nacional,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R59,* Gobierno provincial, gobierno provincial,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R6,CLANAE,clanae,Descripción,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R60,* Gobierno municipal, gobierno municipal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R61,M,m,ENSEÑANZA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R62,* Instrucción - Sector Público, instruccin sector pblico,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R63,* Instrucción - Sector Privado:, instruccin sector privado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R64,N,n,SERVICIOS SOCIALES Y DE SALUD,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R65,Salud Pública,salud pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R66,Salud Privada,salud privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R67,O,o,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R68,Servicios de Saneamiento,servicios de saneamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R69,Servicios de Asociaciones n.c.p.,servicios de asociaciones ncp,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R70,Servicios Personales,servicios personales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R71,P,p,SERVICIOS DOMESTICO,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R72,Servicios personales y de los hogares,servicios personales y de los hogares,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIk,CIk,CIk:R73,Más,ms,SIFMI,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R10,Derechos de importación,derechos de importacin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R11,Impuestos a los productos netos de subsidios,impuestos a los productos netos de subsidios,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R12,Ingresos Brutos,ingresos brutos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R13,VALOR AGREGADO pb,valor agregado pb,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R14,A,a,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R15,Cultivos agrícolas,cultivos agrcolas,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R16,Cría de animales,cra de animales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R17,Servicios agropecuarios,servicios agropecuarios,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R18,"Silvicultura, extracción de madera",silvicultura extraccin de madera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R19,B,b,PESCA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R20,C,c,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R21,xv,xv,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R22,Extraccion de petroleo crudo y gas natural,extraccion de petroleo crudo y gas natural,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R23,"Actividades  de servicios relacionadas con la extraccion de petroleo y gas, excepto las actividades de prospeccion",actividades de servicios relacionadas con la extraccion de petroleo y gas excepto las actividades de prospeccion,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R24,"Extraccion de piedra, arena y arcillas",extraccion de piedra arena y arcillas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R25,0,0,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R26,D,d,INDUSTRIA MANUFACTURERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R27,Alimentos y Bebidas,alimentos y bebidas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R28,"Fabricación de productos textiles, confecciones y cueros",fabricacin de productos textiles confecciones y cueros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R29,"Madera, elaboración y productos de la madera y Ss de impresión",madera elaboracin y productos de la madera y ss de impresin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R30,"Químicos, plásticos, caucho y minerales no metálicos",qumicos plsticos caucho y minerales no metlicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R31,Fabricación de productos para el hogar,fabricacin de productos para el hogar,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R32,Fabricación de productos electrónicos,fabricacin de productos electrnicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R33,Resto de la industria,resto de la industria,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R34,E,e,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R35,Electricidad,electricidad,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R36,Gas,gas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R37,Agua y Cloacas,agua y cloacas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R38,F,f,CONSTRUCCION,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R39,Privada,privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R40,Pública,pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R41,G,g,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R42,Venta de automotores y combustibles,venta de automotores y combustibles,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R43,Venta Comercio Mayorista,venta comercio mayorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R44,Venta Comercio Minorista,venta comercio minorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R45,H,h,HOTELES Y RESTAURANTES,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R46,Hoteles ; campamentos y otros tipos de hospedaje temporal,hoteles  campamentos y otros tipos de hospedaje temporal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R47,"Restaurantes, bares y cantinas",restaurantes bares y cantinas,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R48,I,i,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R49,Ss de Transporte y Almacenamiento,ss de transporte y almacenamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R50,Ss de Correos y Telecomunicaciones,ss de correos y telecomunicaciones,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R51,J,j,INTERMEDIACION FINANCIERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R52,Ss de Intermediación Financiera,ss de intermediacin financiera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R53,Ss de Seguros,ss de seguros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R54,K,k,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R55,Ss Inmobiliarios y de Alquiler,ss inmobiliarios y de alquiler,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R56,Ss a las Empresas,ss a las empresas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R57,L,l,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R58,* Gobierno nacional, gobierno nacional,,A,nacional,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R59,* Gobierno provincial, gobierno provincial,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R6,CLANAE,clanae,Descripción,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R60,* Gobierno municipal, gobierno municipal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R61,M,m,ENSEÑANZA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R62,* Instrucción - Sector Público, instruccin sector pblico,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R63,* Instrucción - Sector Privado:, instruccin sector privado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R64,N,n,SERVICIOS SOCIALES Y DE SALUD,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R65,Salud Pública,salud pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R66,Salud Privada,salud privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R67,O,o,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R68,Servicios de Saneamiento,servicios de saneamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R69,Servicios de Asociaciones n.c.p.,servicios de asociaciones ncp,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R70,Servicios Personales,servicios personales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R71,P,p,SERVICIOS DOMESTICO,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R72,Servicios personales y de los hogares,servicios personales y de los hogares,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R73,Menos,menos,SIFMI,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R8,PRODUCTO GEOGRAFICO BRUTOpm,producto geografico brutopm,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABk,VABk,VABk:R9,Impuesto al Valor Agregado,impuesto al valor agregado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R10,Derechos de importación,derechos de importacin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R11,Impuestos a los productos netos de subsidios,impuestos a los productos netos de subsidios,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R12,Ingresos Brutos,ingresos brutos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R13,VALOR BRUTO DE LA PRODUCCIONpb,valor bruto de la produccionpb,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R14,A,a,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R15,Cultivos agrícolas,cultivos agrcolas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R16,Cría de animales,cra de animales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R17,Servicios agropecuarios,servicios agropecuarios,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R18,"Silvicultura, extracción de madera",silvicultura extraccin de madera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R19,B,b,PESCA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R20,C,c,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R21,"Extracción de carbón y lignito, extracción de turba",extraccin de carbn y lignito extraccin de turba,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R22,Extraccion de petroleo crudo y gas natural,extraccion de petroleo crudo y gas natural,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R23,"Actividades  de servicios relacionadas con la extraccion de petroleo y gas, excepto las actividades de prospeccion",actividades de servicios relacionadas con la extraccion de petroleo y gas excepto las actividades de prospeccion,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R24,"Extraccion de piedra, arena y arcillas",extraccion de piedra arena y arcillas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R25,0,0,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R26,D,d,INDUSTRIA MANUFACTURERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R27,Alimentos y Bebidas,alimentos y bebidas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R28,"Fabricación de productos textiles, confecciones y cueros",fabricacin de productos textiles confecciones y cueros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R29,"Madera, elaboración y productos de la madera y Ss de impresión",madera elaboracin y productos de la madera y ss de impresin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R30,"Químicos, plásticos, caucho y minerales no metálicos",qumicos plsticos caucho y minerales no metlicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R31,Fabricación de productos para el hogar,fabricacin de productos para el hogar,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R32,Fabricación de productos electrónicos,fabricacin de productos electrnicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R33,Resto de la industria,resto de la industria,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R34,E,e,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R35,Electricidad,electricidad,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R36,Gas,gas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R37,Agua y Cloacas,agua y cloacas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R38,F,f,CONSTRUCCION,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R39,Privada,privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R40,Pública,pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R41,G,g,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R42,Venta de automotores y combustibles,venta de automotores y combustibles,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R43,Venta Comercio Mayorista,venta comercio mayorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R44,Venta Comercio Minorista,venta comercio minorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R45,H,h,HOTELES Y RESTAURANTES,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R46,Hoteles ; campamentos y otros tipos de hospedaje temporal,hoteles  campamentos y otros tipos de hospedaje temporal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R47,"Restaurantes, bares y cantinas",restaurantes bares y cantinas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R48,I,i,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R49,Ss de Transporte y Almacenamiento,ss de transporte y almacenamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R50,Ss de Correos y Telecomunicaciones,ss de correos y telecomunicaciones,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R51,J,j,INTERMEDIACION FINANCIERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R52,Ss de Intermediación Financiera,ss de intermediacin financiera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R53,Ss de Seguros,ss de seguros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R54,K,k,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R55,Ss Inmobiliarios y de Alquiler,ss inmobiliarios y de alquiler,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R56,Ss a las Empresas,ss a las empresas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R57,L,l,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R58,* Gobierno nacional, gobierno nacional,,A,nacional,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R59,* Gobierno provincial, gobierno provincial,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R6,CLANAE,clanae,Descripción,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R60,* Gobierno municipal, gobierno municipal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R61,M,m,ENSEÑANZA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R62,* Instrucción - Sector Público, instruccin sector pblico,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R63,* Instrucción - Sector Privado:, instruccin sector privado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R64,N,n,SERVICIOS SOCIALES Y DE SALUD,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R65,Salud Pública,salud pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R66,Salud Privada,salud privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R67,O,o,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R68,Servicios de Saneamiento,servicios de saneamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R69,Servicios de Asociaciones n.c.p.,servicios de asociaciones ncp,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R70,Servicios Personales,servicios personales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R71,P,p,SERVICIOS DOMESTICO,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R72,Servicios personales y de los hogares,servicios personales y de los hogares,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R8,VALOR BRUTO DE LA PRODUCCIONpm,valor bruto de la produccionpm,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VBPc,VBPc,VBPc:R9,Impuesto al Valor Agregado,impuesto al valor agregado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R13,CONSUMO INTERMEDIO pc,consumo intermedio pc,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R14,A,a,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R15,Cultivos agrícolas,cultivos agrcolas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R16,Cría de animales,cra de animales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R17,Servicios agropecuarios,servicios agropecuarios,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R18,"Silvicultura, extracción de madera",silvicultura extraccin de madera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R19,B,b,PESCA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R20,C,c,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R21,"Extracción de carbón y lignito, extracción de turba",extraccin de carbn y lignito extraccin de turba,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R22,Extraccion de petroleo crudo y gas natural,extraccion de petroleo crudo y gas natural,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R23,"Actividades  de servicios relacionadas con la extraccion de petroleo y gas, excepto las actividades de prospeccion",actividades de servicios relacionadas con la extraccion de petroleo y gas excepto las actividades de prospeccion,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R24,"Extraccion de piedra, arena y arcillas",extraccion de piedra arena y arcillas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R25,0,0,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R26,D,d,INDUSTRIA MANUFACTURERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R27,Alimentos y Bebidas,alimentos y bebidas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R28,"Fabricación de productos textiles, confecciones y cueros",fabricacin de productos textiles confecciones y cueros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R29,"Madera, elaboración y productos de la madera y Ss de impresión",madera elaboracin y productos de la madera y ss de impresin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R30,"Químicos, plásticos, caucho y minerales no metálicos",qumicos plsticos caucho y minerales no metlicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R31,Fabricación de productos para el hogar,fabricacin de productos para el hogar,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R32,Fabricación de productos electrónicos,fabricacin de productos electrnicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R33,Resto de la industria,resto de la industria,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R34,E,e,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R35,Electricidad,electricidad,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R36,Gas,gas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R37,Agua y Cloacas,agua y cloacas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R38,F,f,CONSTRUCCION,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R39,Privada,privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R40,Pública,pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R41,G,g,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R42,Venta de automotores y combustibles,venta de automotores y combustibles,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R43,Venta Comercio Mayorista,venta comercio mayorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R44,Venta Comercio Minorista,venta comercio minorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R45,H,h,HOTELES Y RESTAURANTES,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R46,Hoteles ; campamentos y otros tipos de hospedaje temporal,hoteles  campamentos y otros tipos de hospedaje temporal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R47,"Restaurantes, bares y cantinas",restaurantes bares y cantinas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R48,I,i,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R49,Ss de Transporte y Almacenamiento,ss de transporte y almacenamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R50,Ss de Correos y Telecomunicaciones,ss de correos y telecomunicaciones,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R51,J,j,INTERMEDIACION FINANCIERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R52,Ss de Intermediación Financiera,ss de intermediacin financiera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R53,Ss de Seguros,ss de seguros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R54,K,k,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R55,Ss Inmobiliarios y de Alquiler,ss inmobiliarios y de alquiler,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R56,Ss a las Empresas,ss a las empresas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R57,L,l,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R58,* Gobierno nacional, gobierno nacional,,A,nacional,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R59,* Gobierno provincial, gobierno provincial,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R6,CLANAE,clanae,Descripción,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R60,* Gobierno municipal, gobierno municipal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R61,M,m,ENSEÑANZA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R62,* Instrucción - Sector Público, instruccin sector pblico,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R63,* Instrucción - Sector Privado:, instruccin sector privado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R64,N,n,SERVICIOS SOCIALES Y DE SALUD,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R65,Salud Pública,salud pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R66,Salud Privada,salud privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R67,O,o,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R68,Servicios de Saneamiento,servicios de saneamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R69,Servicios de Asociaciones n.c.p.,servicios de asociaciones ncp,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R70,Servicios Personales,servicios personales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R71,P,p,SERVICIOS DOMESTICO,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R72,Servicios personales y de los hogares,servicios personales y de los hogares,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,CIc,CIc,CIc:R73,Menos,menos,SIFMI,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R10,Derechos de importación,derechos de importacin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R11,Impuestos a los productos netos de subsidios,impuestos a los productos netos de subsidios,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R12,Ingresos Brutos,ingresos brutos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R13,VALOR AGREGADO BRUTOpb,valor agregado brutopb,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R14,A,a,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R15,Cultivos agrícolas,cultivos agrcolas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R16,Cría de animales,cra de animales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R17,Servicios agropecuarios,servicios agropecuarios,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R18,"Silvicultura, extracción de madera",silvicultura extraccin de madera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R19,B,b,PESCA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R20,C,c,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R21,"Extracción de carbón y lignito, extracción de turba",extraccin de carbn y lignito extraccin de turba,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R22,Extraccion de petroleo crudo y gas natural,extraccion de petroleo crudo y gas natural,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R23,"Actividades  de servicios relacionadas con la extraccion de petroleo y gas, excepto las actividades de prospeccion",actividades de servicios relacionadas con la extraccion de petroleo y gas excepto las actividades de prospeccion,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R24,"Extraccion de piedra, arena y arcillas",extraccion de piedra arena y arcillas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R25,0,0,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R26,D,d,INDUSTRIA MANUFACTURERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R27,Alimentos y Bebidas,alimentos y bebidas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R28,"Fabricación de productos textiles, confecciones y cueros",fabricacin de productos textiles confecciones y cueros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R29,"Madera, elaboración y productos de la madera y Ss de impresión",madera elaboracin y productos de la madera y ss de impresin,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R30,"Químicos, plásticos, caucho y minerales no metálicos",qumicos plsticos caucho y minerales no metlicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R31,Fabricación de productos para el hogar,fabricacin de productos para el hogar,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R32,Fabricación de productos electrónicos,fabricacin de productos electrnicos,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R33,Resto de la industria,resto de la industria,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R34,E,e,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R35,Electricidad,electricidad,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R36,Gas,gas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R37,Agua y Cloacas,agua y cloacas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R38,F,f,CONSTRUCCION,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R39,Privada,privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R40,Pública,pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R41,G,g,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R42,Venta de automotores y combustibles,venta de automotores y combustibles,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R43,Venta Comercio Mayorista,venta comercio mayorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R44,Venta Comercio Minorista,venta comercio minorista,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R45,H,h,HOTELES Y RESTAURANTES,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R46,Hoteles ; campamentos y otros tipos de hospedaje temporal,hoteles  campamentos y otros tipos de hospedaje temporal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R47,"Restaurantes, bares y cantinas",restaurantes bares y cantinas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R48,I,i,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R49,Ss de Transporte y Almacenamiento,ss de transporte y almacenamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R50,Ss de Correos y Telecomunicaciones,ss de correos y telecomunicaciones,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R51,J,j,INTERMEDIACION FINANCIERA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R52,Ss de Intermediación Financiera,ss de intermediacin financiera,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R53,Ss de Seguros,ss de seguros,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R54,K,k,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R55,Ss Inmobiliarios y de Alquiler,ss inmobiliarios y de alquiler,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R56,Ss a las Empresas,ss a las empresas,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R57,L,l,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R58,* Gobierno nacional, gobierno nacional,,A,nacional,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R59,* Gobierno provincial, gobierno provincial,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R6,CLANAE,clanae,Descripción,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R60,* Gobierno municipal, gobierno municipal,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R61,M,m,ENSEÑANZA,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R62,* Instrucción - Sector Público, instruccin sector pblico,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R63,* Instrucción - Sector Privado:, instruccin sector privado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R64,N,n,SERVICIOS SOCIALES Y DE SALUD,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R65,Salud Pública,salud pblica,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R66,Salud Privada,salud privada,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R67,O,o,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R68,Servicios de Saneamiento,servicios de saneamiento,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R69,Servicios de Asociaciones n.c.p.,servicios de asociaciones ncp,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R70,Servicios Personales,servicios personales,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R71,P,p,SERVICIOS DOMESTICO,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R72,Servicios personales y de los hogares,servicios personales y de los hogares,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R73,Más,ms,SIFMI,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R8,PRODUCTO GEOGRAFICO BRUTOpm,producto geografico brutopm,,A,provincial,2004-12-31,2025-12-31,22,1
+Modelo cierre 18abr25.xlsx,VABc,VABc,VABc:R9,Impuesto al Valor Agregado,impuesto al valor agregado,,A,provincial,2004-12-31,2025-12-31,22,0
+Modelo cierre 18abr25.xlsx,2004,2004,2004:C,2004_C,2004 c,VBPpb = Valor Bruto de la Producción a precios básicos,irregular,provincial,1982-02-18,2084-01-13,168,0
+Modelo cierre 18abr25.xlsx,2004,2004,2004:D,2004_D,2004 d,,irregular,provincial,1982-02-18,2084-01-13,168,0
+Modelo cierre 18abr25.xlsx,2004,2004,2004:E,2004_E,2004 e,,irregular,provincial,1982-02-18,2084-01-13,168,0
+Modelo cierre 18abr25.xlsx,2004,2004,2004:G,2004_G,2004 g,,irregular,provincial,1982-02-18,2084-01-13,168,0
+Modelo cierre 18abr25.xlsx,2004,2004,2004:H,2004_H,2004 h,,irregular,provincial,1982-02-18,2084-01-13,168,0
+Modelo cierre 18abr25.xlsx,2004,2004,2004:I,2004_I,2004 i,,irregular,provincial,1982-02-18,2084-01-13,168,0
+Modelo cierre 18abr25.xlsx,2004,2004,2004:K,2004_K,2004 k,,irregular,provincial,1982-02-18,2084-01-13,168,0
+Modelo cierre 18abr25.xlsx,2004,2004,2004:L,2004_L,2004 l,,irregular,provincial,1982-02-18,2084-01-13,168,0
+Modelo cierre 18abr25.xlsx,2004,2004,2004:M,2004_M,2004 m,,irregular,provincial,1982-02-18,2084-01-13,168,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R10,B,b,Pesca y servicios conexos,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R11,C,c,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R12,D,d,Industria Manufacturera,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R13,E,e,"Electricidad, gas y agua",A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R14,F,f,Construcción,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R15,G,g,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R16,H,h,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R17,I,i,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R18,J,j,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R19,K,k,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R20,L,l,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R21,M,m,Enseñanza,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R22,N,n,Servicios sociales y de salud,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R23,O,o,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R24,P,p,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R25,SIFMI,sifmi,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R4,Producto Bruto Geográfico a precios de mercado,producto bruto geogrfico a precios de mercado,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R6,Valor Agregado Bruto a precios básicos,valor agregado bruto a precios bsicos,,A,provincial,2004-12-31,2023-12-31,20,0
+Modelo cierre 18abr25.xlsx,IPI TD,IPI TD,IPI TD:R9,A,a,,A,provincial,2004-12-31,2023-12-31,20,0

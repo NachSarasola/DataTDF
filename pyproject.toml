@@ -1,0 +1,63 @@
+[project]
+name = "tdf-economic-pipeline"
+version = "0.2.0"
+description = "Integrated economic analytics pipeline for Tierra del Fuego (BEM/PEP/CE + PGB + IPIEC)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "requests>=2.31",
+  "beautifulsoup4>=4.12",
+  "statsmodels>=0.14",
+  "scipy>=1.12",
+  "pyarrow>=16.0",
+  "nbformat>=5.10",
+  "matplotlib>=3.8",
+  "scikit-learn>=1.4",
+  "xgboost>=2.0",
+  "plotly>=6.0",
+  "streamlit>=1.40",
+  "fastapi>=0.110",
+  "uvicorn>=0.30",
+  "pydantic>=2.0",
+  "pydantic-settings>=2.0",
+  "jinja2>=3.1",
+  "seaborn>=0.13",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2",
+  "ruff>=0.4",
+  "mypy>=1.10",
+  "hypothesis>=6.100",
+]
+explainability = [
+  "shap>=0.44",
+]
+macro_rf = [
+  "MacroRandomForest>=1.0",
+]
+dashboard = [
+  "kaleido>=1.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false

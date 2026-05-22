@@ -1,0 +1,67 @@
+Metadata-Version: 2.4
+Name: tdf-economic-pipeline
+Version: 0.1.0
+Summary: Integrated economic analytics pipeline for Tierra del Fuego (BEM/PEP/CE + PGB + IPIEC).
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=2.2
+Requires-Dist: numpy>=1.26
+Requires-Dist: requests>=2.31
+Requires-Dist: beautifulsoup4>=4.12
+Requires-Dist: statsmodels>=0.14
+Requires-Dist: scipy>=1.12
+Requires-Dist: pyarrow>=16.0
+Requires-Dist: nbformat>=5.10
+Requires-Dist: matplotlib>=3.8
+Provides-Extra: dev
+Requires-Dist: pytest>=8.2; extra == "dev"
+
+# TDF Economic Pipeline
+
+Integrated implementation of:
+- `datos_informes_R.xlsx` (BEM/PEP/CE),
+- `Modelo cierre 18abr25.xlsx` (PGB production account detail),
+- IPIEC `Estadísticas Económicas` portal.
+
+## What this pipeline delivers
+
+- Automatic IPIEC registry discovery and metadata versioning.
+- Download and hashing of all discovered IPIEC files.
+- XLSX extraction without `openpyxl` (direct OOXML parser).
+- Unified canonical panel with source priorities and vintages.
+- PGB integration and validation controls.
+- QA reports (schema, availability, overlap, consistency flags).
+- Advanced analytics outputs:
+  - lagged correlations,
+  - Granger causality scans,
+  - VAR impulse responses (when feasible),
+  - PGB structural decomposition,
+  - bridge nowcasting dataset.
+- Reproducible scientific notebook generation.
+
+## Quick start
+
+```powershell
+python -m pip install -e .
+python scripts\run_monthly_cycle.py
+```
+
+Main outputs:
+- `data/registry/*.parquet` and `*.csv`
+- `data/staged/*.parquet`
+- `data/curated/series_panel.parquet`
+- `data/quality/*.csv`
+- `data/analytics/*.parquet`
+- `data/notebooks/tdf_scientific_notebook.ipynb`
+
+## Local source assumptions
+
+The pipeline expects these files in repository root:
+- `datos_informes_R.xlsx`
+- `Modelo cierre 18abr25.xlsx`
+
+## Notes
+
+- PGB baseline is set to `2004Q1-2024Q4`.
+- 2025 values from `Modelo cierre 18abr25.xlsx` are flagged and excluded from baseline controls.
+- Formula values are read from cached cell values (no external workbook recalculation).

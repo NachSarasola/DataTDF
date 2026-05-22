@@ -1,0 +1,13 @@
+factor,ar_order,aic,bic,n_obs,optimal_aic,optimal_bic
+factor_demanda_interna,1,746.3276434539032,757.0781323802482,266,False,False
+factor_demanda_interna,2,745.9082456692116,760.2271649731565,265,False,False
+factor_demanda_interna,3,726.0608543027013,743.9405998184328,264,False,False
+factor_demanda_interna,4,714.5438702706255,735.976794463692,263,True,True
+factor_turismo,1,747.6528055722794,758.4032944986245,266,False,False
+factor_turismo,2,743.4748319844446,757.7937512883894,265,False,True
+factor_turismo,3,742.8194017130219,760.6991472287534,264,False,False
+factor_turismo,4,738.0513570481165,759.4842812411831,263,True,False
+factor_industria_hidrocarburos,1,764.8441125877908,775.594601514136,266,False,False
+factor_industria_hidrocarburos,2,755.656846163142,769.9757654670868,265,False,False
+factor_industria_hidrocarburos,3,754.6081743862188,772.4879199019504,264,False,False
+factor_industria_hidrocarburos,4,747.4440460182618,768.8769702113284,263,True,True

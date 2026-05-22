@@ -1,0 +1,17 @@
+metric,value
+pearson_corr,-0.0835573975815015
+pearson_p,0.17504874078535052
+spearman_corr,-0.11476224867486039
+spearman_p,0.06210704198800607
+n_obs,265.0
+valid_corr_gt_0.5,0.0
+rolling_mean_corr,-0.2223077897021211
+rolling_median_corr,-0.33478856035793203
+rolling_min_corr,-0.5529975102705574
+rolling_max_corr,0.5186559228582779
+pct_high_corr,0.0
+pct_low_corr,89.13043478260869
+best_lag_months,-7.0
+best_lag_corr,0.19353836386110088
+imaef_causes_emae,1.0
+emae_causes_imaef,0.0

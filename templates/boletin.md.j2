@@ -1,0 +1,41 @@
+# Boletín IMAEF-TDF — {{ periodo }}
+
+> Índice Mensual de Actividad Económica de Tierra del Fuego
+> Generado automáticamente · Pipeline TDF Economic Pipeline
+
+---
+
+## IMAEF agregado y factores sectoriales
+
+| Período | IMAEF nivel | Var. mensual | Demanda interna | Turismo | Industria + Hidrocarburos |
+|---------|-------------|--------------|-----------------|---------|---------------------------|
+{% for row in imaef_table -%}
+| {{ row.period }} | {{ "%.1f"|format(row.level) }} | {{ "%+.2f"|format(row.mom) }} | {{ "%+.2f"|format(row.f_demanda) }} | {{ "%+.2f"|format(row.f_turismo) }} | {{ "%+.2f"|format(row.f_industria) }} |
+{% endfor %}
+
+> Los factores se reportan como desvíos estandarizados respecto del período base 2004-2010 (mean=0, sd=1).
+> El IMAEF agregado pondera los factores por la participación sectorial en facturación IIBB (2020-2024).
+
+## Nowcast VAB — Trimestre {{ trimestre_actual }}
+
+| | |
+|--|--|
+| **Nowcast crecimiento** | {{ "%+.1f%%"|format(nowcast_pct) }} trim. a trim. |
+| **Intervalo 90% (Kalman)** | [{{ "%+.1f%%"|format(ci_low_pct) }}, {{ "%+.1f%%"|format(ci_high_pct) }}] |
+| **Indicadores observados** | {{ n_indicators }} de 38 |
+
+## Principales contribuyentes al nowcast
+
+{% if news_rows %}
+| Indicador | Sorpresa | Contribución |
+|-----------|---------|-------------|
+{% for n in news_rows -%}
+| {{ n.indicator }} | {{ "%+.4f"|format(n.news) }} | {{ "%+.4f"|format(n.contribution) }} |
+{% endfor %}
+{% else %}
+_Sin datos de sorpresas disponibles para este período._
+{% endif %}
+
+---
+*Fuente: IPIEC TDF, Modelo de Cierre IPIEC, datos_informes_R, IIBB Facturación xSec.*
+*Metodología: DFM frecuencia mixta con 3 factores nombrados (Mariano-Murasawa 2003, Bańbura-Modugno 2014).*

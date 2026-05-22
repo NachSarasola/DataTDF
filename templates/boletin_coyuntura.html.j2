@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informe de Coyuntura TDF — {{ periodo }}</title>
+<script src="https://cdn.plot.ly/plotly-3.0.0.min.js"></script>
+<style>
+:root {
+  --primary: #2c5f8a;
+  --primary-dark: #1a3d5c;
+  --secondary: #e8a240;
+  --demanda: #1b9e77;
+  --turismo: #d95f02;
+  --industria: #7570b3;
+  --positive: #27ae60;
+  --negative: #e74c3c;
+  --neutral: #95a5a6;
+  --bg: #f5f7fa;
+  --card: #ffffff;
+  --text: #1a2535;
+  --muted: #6c757d;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.6;
+}
+a { color: var(--primary); }
+
+/* ---- Header ---- */
+.site-header {
+  background: var(--primary-dark);
+  color: #fff;
+  padding: 20px 0;
+}
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+}
+.header-title { font-size: 1.3rem; font-weight: 700; line-height: 1.2; }
+.header-subtitle { font-size: 0.82rem; opacity: 0.75; margin-top: 4px; }
+.header-date {
+  text-align: right;
+  font-size: 0.9rem;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+/* ---- Layout ---- */
+.container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+.section { margin: 32px auto; max-width: 960px; padding: 0 24px; }
+
+/* ---- Cards ---- */
+.card {
+  background: var(--card);
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+/* ---- KPI grid ---- */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.kpi-card {
+  background: var(--bg);
+  border-radius: 8px;
+  padding: 16px 18px;
+  border-top: 3px solid var(--primary);
+}
+.kpi-card.positive { border-top-color: var(--positive); }
+.kpi-card.negative { border-top-color: var(--negative); }
+.kpi-card.neutral  { border-top-color: var(--neutral); }
+.kpi-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+.kpi-value { font-size: 1.65rem; font-weight: 700; color: var(--primary-dark); line-height: 1; }
+.kpi-delta { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+
+/* ---- Síntesis ---- */
+.sintesis-text {
+  color: #374151;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ---- Sector table ---- */
+.sector-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+.sector-table th {
+  background: var(--bg);
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+.sector-table td { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; }
+.sector-table tr:last-child td { border-bottom: none; }
+.phase-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.phase-expansion  { background: #d4edda; color: #155724; }
+.phase-slowdown   { background: #fff3cd; color: #856404; }
+.phase-recovery   { background: #fde8d8; color: #7d3c00; }
+.phase-contraction{ background: #f8d7da; color: #721c24; }
+
+/* ---- Top movers ---- */
+.movers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 8px; }
+.movers-list { list-style: none; }
+.movers-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.88rem;
+}
+.movers-list li:last-child { border-bottom: none; }
+.mover-bar {
+  height: 6px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.mover-label { color: var(--text); flex: 1; }
+.mover-val { font-weight: 600; font-size: 0.82rem; white-space: nowrap; }
+.mover-block { font-size: 0.72rem; color: var(--muted); }
+.movers-title { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: var(--muted); margin-bottom: 10px; }
+.rising-title { color: var(--positive); }
+.falling-title { color: var(--negative); }
+
+/* ---- IMAEF context box ---- */
+.context-box {
+  background: #f0f4f8;
+  border-left: 4px solid var(--primary);
+  border-radius: 0 8px 8px 0;
+  padding: 14px 18px;
+  font-size: 0.88rem;
+  color: #374151;
+  margin-top: 16px;
+}
+
+/* ---- Nota metodológica ---- */
+details {
+  background: var(--card);
+  border-radius: 8px;
+  padding: 0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+details summary {
+  padding: 14px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 0.9rem;
+  list-style: none;
+}
+details summary::before { content: "+ "; }
+details[open] summary::before { content: "- "; }
+.nota-body { padding: 4px 20px 18px; font-size: 0.85rem; color: #4b5563; line-height: 1.7; }
+.nota-body p { margin-bottom: 10px; }
+
+/* ---- Footer ---- */
+footer {
+  background: var(--primary-dark);
+  color: rgba(255,255,255,0.65);
+  text-align: center;
+  font-size: 0.78rem;
+  padding: 20px;
+  margin-top: 40px;
+}
+footer strong { color: #fff; }
+
+/* ---- Responsive ---- */
+@media (max-width: 600px) {
+  .header-inner { flex-direction: column; align-items: flex-start; }
+  .header-date { text-align: left; }
+  .kpi-value { font-size: 1.3rem; }
+  .movers-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <div class="header-title">Informe de Coyuntura Económica — Tierra del Fuego</div>
+      <div class="header-subtitle">IPIEC · Índice de Difusión Sectorial</div>
+    </div>
+    <div class="header-date">{{ periodo }}<br><span style="font-size:0.75rem;opacity:0.65">Generado: {{ generated_at }}</span></div>
+  </div>
+</header>
+
+<!-- ========= SÍNTESIS EJECUTIVA ========= -->
+<div class="section">
+  <div class="card">
+    <div class="card-title">Síntesis Ejecutiva</div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card {{ 'positive' if di_global >= 50 else 'negative' }}">
+        <div class="kpi-label">DI Global (3M)</div>
+        <div class="kpi-value">{{ "%.0f"|format(di_global) }}%</div>
+        <div class="kpi-delta">{{ n_positive }} de {{ n_total }} indicadores</div>
+      </div>
+      <div class="kpi-card {{ phase_global_css }}">
+        <div class="kpi-label">Fase Global</div>
+        <div class="kpi-value" style="font-size:1.1rem;padding-top:4px">{{ phase_global_label }}</div>
+        <div class="kpi-delta">{{ phase_global_desc }}</div>
+      </div>
+      <div class="kpi-card neutral">
+        <div class="kpi-label">IMAEF (contexto)</div>
+        <div class="kpi-value">{{ "%.1f"|format(imaef_level) }}</div>
+        <div class="kpi-delta">Base 2004-2010 = 100</div>
+      </div>
+      <div class="kpi-card {{ 'positive' if best_di >= 50 else 'negative' }}">
+        <div class="kpi-label">Mejor Sector</div>
+        <div class="kpi-value" style="font-size:1rem;padding-top:6px">{{ best_sector_label }}</div>
+        <div class="kpi-delta">DI {{ "%.0f"|format(best_di) }}%</div>
+      </div>
+    </div>
+
+    <p class="sintesis-text">{{ sintesis }}</p>
+  </div>
+</div>
+
+<!-- ========= SECCIÓN 1: ÍNDICE DE DIFUSIÓN ========= -->
+<div class="section">
+  <div class="card">
+    <div class="card-title">Índice de Difusión Sectorial</div>
+
+    {{ div_di }}
+
+    <table class="sector-table" style="margin-top:20px">
+      <thead>
+        <tr>
+          <th>Sector</th>
+          <th>DI Actual</th>
+          <th>Fase</th>
+          <th>Indicadores activos</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for s in sectors %}
+        <tr>
+          <td><strong>{{ s.label }}</strong></td>
+          <td>{{ "%.0f"|format(s.di) if s.di == s.di else "N/D" }}%</td>
+          <td><span class="phase-badge phase-{{ s.phase }}">{{ s.phase_label }}</span></td>
+          <td>{{ s.n_positive }}/{{ s.n_total }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ========= SECCIÓN 2: IMAEF + TOP MOVERS ========= -->
+<div class="section">
+  <div class="card">
+    <div class="card-title">Actividad Económica — Factores Estructurales (contexto histórico)</div>
+
+    {{ div_imaef }}
+
+    <div class="context-box">
+      El IMAEF es un índice de nivel construido con un Modelo de Factores Dinámicos (DFM).
+      Se presenta como contexto histórico; la señal de coyuntura primaria es el Índice de Difusión.
+      Nivel actual: <strong>{{ "%.1f"|format(imaef_level) }}</strong> (base 2004-2010 = 100).
+    </div>
+
+    {% if top_rising or top_falling %}
+    <div class="movers-grid" style="margin-top:20px">
+      <div>
+        <div class="movers-title rising-title">Indicadores con mayor alza ({{ periodo }})</div>
+        <ul class="movers-list">
+          {% for m in top_rising %}
+          <li>
+            <div class="mover-bar" style="width:{{ [m.pct_width, 4]|max }}px;background:var(--positive)"></div>
+            <div>
+              <div class="mover-label">{{ m.label }}</div>
+              <div class="mover-block">{{ m.block_label }}</div>
+            </div>
+            <div class="mover-val" style="color:var(--positive)">+{{ "%.1f"|format(m.value * 100) }}%</div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div>
+        <div class="movers-title falling-title">Indicadores con mayor caída ({{ periodo }})</div>
+        <ul class="movers-list">
+          {% for m in top_falling %}
+          <li>
+            <div class="mover-bar" style="width:{{ [m.pct_width, 4]|max }}px;background:var(--negative)"></div>
+            <div>
+              <div class="mover-label">{{ m.label }}</div>
+              <div class="mover-block">{{ m.block_label }}</div>
+            </div>
+            <div class="mover-val" style="color:var(--negative)">{{ "%.1f"|format(m.value * 100) }}%</div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</div>
+
+<!-- ========= NOTA METODOLÓGICA ========= -->
+<div class="section">
+  <details>
+    <summary>Nota metodológica</summary>
+    <div class="nota-body">
+      <p><strong>Índice de Difusión:</strong> Cuenta qué fracción de indicadores del panel
+      muestran variación positiva respecto al mes anterior (o respecto al año anterior, según
+      el código de transformación de cada serie). No requiere estimación de parámetros ni
+      ponderaciones. Rango: 0% (todos contraryendo) a 100% (todos creciendo). Umbral neutral: 50%.
+      Se suaviza con media móvil de 3 meses para reducir ruido de un solo mes.
+      Metodología: Conference Board (2000), ISM PMI.</p>
+      <p><strong>Clasificación de fases:</strong> Expansión (&gt;60%), Desaceleración (50-60%),
+      Recuperación (tendencia alcista desde &lt;40%), Contracción (≤50%).
+      La fase solo cambia después de 2 meses consecutivos en la nueva zona (histéresis).</p>
+      <p><strong>IMAEF:</strong> Índice Mensual de Actividad Económica Fueguina. Construido
+      con un DFM de bloque (k=3 factores: demanda interna, turismo, industria/hidrocarburos),
+      estimado por Expectation-Maximization. Base 2004-2010 = 100. Se presenta como contexto
+      histórico, no como herramienta de nowcasting (la relación entre IMAEF trimestral y
+      PGBk no es estadísticamente significativa con los datos disponibles).</p>
+      <p><strong>Panel de indicadores:</strong> ~40 series mensuales del IPIEC TDF.
+      Transformadas según código de transformación (log-diferencia o diferencia simple).
+      Solo se reporta el DI en meses con al menos el 50% de indicadores disponibles.</p>
+      <p>Fuente de datos: IPIEC Tierra del Fuego · Modelo de Cierre Provincial.
+      Pipeline de procesamiento: tdf-pipeline v5.</p>
+    </div>
+  </details>
+</div>
+
+<footer>
+  <strong>IPIEC Tierra del Fuego</strong> · Informe de Coyuntura Económica · {{ periodo }} ·
+  Generado automáticamente el {{ generated_at }} · Pipeline tdf-pipeline v5
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+module,metric,value,threshold,status
+factor_selection,variance_explained_3f,43.399260884697675,50,REVIEW
+stationarity,stationary_ratio,0.776,0.70,PASS
+block_validation,correct_assignment_rate,0.621,0.50,PASS
+indicator_quality,low_content_ratio,0.241,0.30,PASS

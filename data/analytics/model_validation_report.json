@@ -1,0 +1,69 @@
+{
+  "factor_selection": {
+    "variance_explained_3f": 43.399260884697675,
+    "recommendation": "k=3 justified by economic structure (3 blocks) and scree elbow"
+  },
+  "stationarity": {
+    "n_stationary": 45,
+    "n_total": 58,
+    "non_stationary_series": [
+      "supermerc_ventas_total",
+      "supermerc_limpieza_perfum",
+      "salario_sector_comercio",
+      "salario_sector_manufactura",
+      "elec_uso_general",
+      "prestamos_bancarios",
+      "pernoctaciones_ushuaia",
+      "frontera_total_movimientos",
+      "frontera_entrada_personas",
+      "habitaciones_ocupadas_ush",
+      "plazas_ocupadas_ush",
+      "ind_textil_total",
+      "elec_medianas_demandas"
+    ]
+  },
+  "block_validation": {
+    "n_correct": 36,
+    "n_total": 58,
+    "misassignment_rate": 0.379
+  },
+  "ar_order": {
+    "factor_demanda_interna": {
+      "aic_order": 4,
+      "bic_order": 4
+    },
+    "factor_turismo": {
+      "aic_order": 4,
+      "bic_order": 2
+    },
+    "factor_industria_hidrocarburos": {
+      "aic_order": 4,
+      "bic_order": 4
+    }
+  },
+  "indicator_quality": {
+    "n_assessed": 58,
+    "n_low_content": 14,
+    "mean_r_squared": 0.2752
+  },
+  "weight_validation": {
+    "ridge_r_squared": 0.0378,
+    "weights": {
+      "demanda_interna": {
+        "iibb_weight": 0.55,
+        "ridge_weight": 0.9243790310630745,
+        "hybrid_vs_iibb_pp": -15.680000000000005
+      },
+      "turismo": {
+        "iibb_weight": 0.08,
+        "ridge_weight": 0.07562096893692546,
+        "hybrid_vs_iibb_pp": 0.0
+      },
+      "industria_hidrocarburos": {
+        "iibb_weight": 0.37,
+        "ridge_weight": 0.0,
+        "hybrid_vs_iibb_pp": 15.680000000000005
+      }
+    }
+  }
+}
